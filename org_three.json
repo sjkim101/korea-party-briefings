@@ -1,0 +1,1226 @@
+[
+  {
+    "party": "rebuild",
+    "region": "",
+    "level": "central",
+    "name": "조국혁신당 중앙당",
+    "url": "https://rebuildingkoreaparty.kr/",
+    "type": "홈페이지"
+  },
+  {
+    "party": "reform",
+    "region": "",
+    "level": "central",
+    "name": "개혁신당 중앙당",
+    "url": "https://reformparty.kr/",
+    "type": "홈페이지"
+  },
+  {
+    "party": "basic",
+    "region": "",
+    "level": "central",
+    "name": "기본소득당 중앙당",
+    "url": "https://www.basicincomeparty.kr/",
+    "type": "홈페이지"
+  },
+  {
+    "party": "rebuild",
+    "region": "",
+    "level": "central",
+    "name": "전국 시·도당 연락처",
+    "url": "https://rebuildingkoreaparty.kr/about/organization/city-and-provincial-parties",
+    "type": "조직 명부"
+  },
+  {
+    "party": "reform",
+    "region": "",
+    "level": "central",
+    "name": "전국 시·도당위원장 명부",
+    "url": "https://reformparty.kr/sub/people",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "",
+    "level": "central",
+    "name": "전국 시·도당위원장 명부",
+    "url": "https://www.basicincomeparty.kr/bikr/people_sido",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "서울",
+    "level": "regional",
+    "name": "서울시당",
+    "url": "https://rebuildingkoreaparty.kr/about/organization/city-and-provincial-parties",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "광주",
+    "level": "regional",
+    "name": "전남광주시당",
+    "url": "https://rebuildingkoreaparty.kr/about/organization/city-and-provincial-parties",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "전남",
+    "level": "regional",
+    "name": "전남광주시당",
+    "url": "https://rebuildingkoreaparty.kr/about/organization/city-and-provincial-parties",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "부산",
+    "level": "regional",
+    "name": "부산시당",
+    "url": "https://rebuildingkoreaparty.kr/about/organization/city-and-provincial-parties",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "대구",
+    "level": "regional",
+    "name": "대구시당",
+    "url": "https://rebuildingkoreaparty.kr/about/organization/city-and-provincial-parties",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "인천",
+    "level": "regional",
+    "name": "인천시당",
+    "url": "https://rebuildingkoreaparty.kr/about/organization/city-and-provincial-parties",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "대전",
+    "level": "regional",
+    "name": "대전시당",
+    "url": "https://rebuildingkoreaparty.kr/about/organization/city-and-provincial-parties",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "울산",
+    "level": "regional",
+    "name": "울산시당",
+    "url": "https://rebuildingkoreaparty.kr/about/organization/city-and-provincial-parties",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "세종",
+    "level": "regional",
+    "name": "세종시당",
+    "url": "https://rebuildingkoreaparty.kr/about/organization/city-and-provincial-parties",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "경기",
+    "level": "regional",
+    "name": "경기도당",
+    "url": "https://rebuildingkoreaparty.kr/about/organization/city-and-provincial-parties",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "강원",
+    "level": "regional",
+    "name": "강원도당",
+    "url": "https://rebuildingkoreaparty.kr/about/organization/city-and-provincial-parties",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "충남",
+    "level": "regional",
+    "name": "충남도당",
+    "url": "https://rebuildingkoreaparty.kr/about/organization/city-and-provincial-parties",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "전북",
+    "level": "regional",
+    "name": "전북도당",
+    "url": "https://rebuildingkoreaparty.kr/about/organization/city-and-provincial-parties",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "경남",
+    "level": "regional",
+    "name": "경남도당",
+    "url": "https://rebuildingkoreaparty.kr/about/organization/city-and-provincial-parties",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "제주",
+    "level": "regional",
+    "name": "제주도당",
+    "url": "https://rebuildingkoreaparty.kr/about/organization/city-and-provincial-parties",
+    "type": "조직 명부"
+  },
+  {
+    "party": "reform",
+    "region": "서울",
+    "level": "regional",
+    "name": "서울시당",
+    "url": "https://reformparty.kr/sub/people",
+    "type": "조직 명부"
+  },
+  {
+    "party": "reform",
+    "region": "광주",
+    "level": "regional",
+    "name": "전남광주시당",
+    "url": "https://reformparty.kr/sub/people",
+    "type": "조직 명부"
+  },
+  {
+    "party": "reform",
+    "region": "전남",
+    "level": "regional",
+    "name": "전남광주시당",
+    "url": "https://reformparty.kr/sub/people",
+    "type": "조직 명부"
+  },
+  {
+    "party": "reform",
+    "region": "부산",
+    "level": "regional",
+    "name": "부산시당",
+    "url": "https://reformparty.kr/sub/people",
+    "type": "조직 명부"
+  },
+  {
+    "party": "reform",
+    "region": "대구",
+    "level": "regional",
+    "name": "대구시당",
+    "url": "https://reformparty.kr/sub/people",
+    "type": "조직 명부"
+  },
+  {
+    "party": "reform",
+    "region": "인천",
+    "level": "regional",
+    "name": "인천시당",
+    "url": "https://reformparty.kr/sub/people",
+    "type": "조직 명부"
+  },
+  {
+    "party": "reform",
+    "region": "대전",
+    "level": "regional",
+    "name": "대전시당",
+    "url": "https://reformparty.kr/sub/people",
+    "type": "조직 명부"
+  },
+  {
+    "party": "reform",
+    "region": "울산",
+    "level": "regional",
+    "name": "울산시당",
+    "url": "https://reformparty.kr/sub/people",
+    "type": "조직 명부"
+  },
+  {
+    "party": "reform",
+    "region": "세종",
+    "level": "regional",
+    "name": "세종시당",
+    "url": "https://reformparty.kr/sub/people",
+    "type": "조직 명부"
+  },
+  {
+    "party": "reform",
+    "region": "경기",
+    "level": "regional",
+    "name": "경기도당",
+    "url": "https://reformparty.kr/sub/people",
+    "type": "조직 명부"
+  },
+  {
+    "party": "reform",
+    "region": "충북",
+    "level": "regional",
+    "name": "충북도당",
+    "url": "https://reformparty.kr/sub/people",
+    "type": "조직 명부"
+  },
+  {
+    "party": "reform",
+    "region": "충남",
+    "level": "regional",
+    "name": "충남도당",
+    "url": "https://reformparty.kr/sub/people",
+    "type": "조직 명부"
+  },
+  {
+    "party": "reform",
+    "region": "경북",
+    "level": "regional",
+    "name": "경북도당",
+    "url": "https://reformparty.kr/sub/people",
+    "type": "조직 명부"
+  },
+  {
+    "party": "reform",
+    "region": "경남",
+    "level": "regional",
+    "name": "경남도당",
+    "url": "https://reformparty.kr/sub/people",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "서울",
+    "level": "regional",
+    "name": "서울시당",
+    "url": "https://www.basicincomeparty.kr/bikr/people_sido?sca=%EC%84%9C%EC%9A%B8",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "광주",
+    "level": "regional",
+    "name": "전남광주시당",
+    "url": "https://www.basicincomeparty.kr/bikr/people_sido?sca=%EC%A0%84%EB%82%A8%EA%B4%91%EC%A3%BC",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "전남",
+    "level": "regional",
+    "name": "전남광주시당",
+    "url": "https://www.basicincomeparty.kr/bikr/people_sido?sca=%EC%A0%84%EB%82%A8%EA%B4%91%EC%A3%BC",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "부산",
+    "level": "regional",
+    "name": "부산시당",
+    "url": "https://www.basicincomeparty.kr/bikr/people_sido?sca=%EB%B6%80%EC%82%B0",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "대구",
+    "level": "regional",
+    "name": "대구시당",
+    "url": "https://www.basicincomeparty.kr/bikr/people_sido?sca=%EB%8C%80%EA%B5%AC",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "인천",
+    "level": "regional",
+    "name": "인천시당",
+    "url": "https://www.basicincomeparty.kr/bikr/people_sido?sca=%EC%9D%B8%EC%B2%9C",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "경기",
+    "level": "regional",
+    "name": "경기도당",
+    "url": "https://www.basicincomeparty.kr/bikr/people_sido?sca=%EA%B2%BD%EA%B8%B0",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "강원",
+    "level": "regional",
+    "name": "강원도당",
+    "url": "https://www.basicincomeparty.kr/bikr/people_sido?sca=%EA%B0%95%EC%9B%90",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "충남",
+    "level": "regional",
+    "name": "충남도당",
+    "url": "https://www.basicincomeparty.kr/bikr/people_sido?sca=%EC%B6%A9%EB%82%A8",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "전북",
+    "level": "regional",
+    "name": "전북도당",
+    "url": "https://www.basicincomeparty.kr/bikr/people_sido?sca=%EC%A0%84%EB%B6%81",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "경남",
+    "level": "regional",
+    "name": "경남도당",
+    "url": "https://www.basicincomeparty.kr/bikr/people_sido?sca=%EA%B2%BD%EB%82%A8",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "서울",
+    "level": "local",
+    "name": "광진구지역위원회",
+    "url": "https://www.basicincomeparty.kr/bikr/notice/9337",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "서울",
+    "level": "local",
+    "name": "구로구금천구영등포구지역위원회",
+    "url": "https://www.basicincomeparty.kr/bikr/notice/9337",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "서울",
+    "level": "local",
+    "name": "노원구지역위원회",
+    "url": "https://www.basicincomeparty.kr/bikr/notice/9337",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "서울",
+    "level": "local",
+    "name": "도봉구지역위원회",
+    "url": "https://www.basicincomeparty.kr/bikr/notice/9337",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "서울",
+    "level": "local",
+    "name": "성동구지역위원회",
+    "url": "https://www.basicincomeparty.kr/bikr/notice/9337",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "서울",
+    "level": "local",
+    "name": "성북구지역위원회",
+    "url": "https://www.basicincomeparty.kr/bikr/notice/9337",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "서울",
+    "level": "local",
+    "name": "은평구지역위원회",
+    "url": "https://www.basicincomeparty.kr/bikr/notice/9337",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "전남",
+    "level": "local",
+    "name": "목포시지역위원회",
+    "url": "https://www.basicincomeparty.kr/bikr/notice/9337",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "전남",
+    "level": "local",
+    "name": "장성군지역위원회",
+    "url": "https://www.basicincomeparty.kr/bikr/notice/9337",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "광주",
+    "level": "local",
+    "name": "광산구지역위원회",
+    "url": "https://www.basicincomeparty.kr/bikr/notice/9337",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "부산",
+    "level": "local",
+    "name": "남구수영구지역위원회",
+    "url": "https://www.basicincomeparty.kr/bikr/notice/9337",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "부산",
+    "level": "local",
+    "name": "동래구금정구지역위원회",
+    "url": "https://www.basicincomeparty.kr/bikr/notice/9337",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "부산",
+    "level": "local",
+    "name": "부산진구연제구지역위원회",
+    "url": "https://www.basicincomeparty.kr/bikr/notice/9337",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "대구",
+    "level": "local",
+    "name": "동구군위군지역위원회",
+    "url": "https://www.basicincomeparty.kr/bikr/notice/9337",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "대구",
+    "level": "local",
+    "name": "중구남구지역위원회",
+    "url": "https://www.basicincomeparty.kr/bikr/notice/9337",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "경기",
+    "level": "local",
+    "name": "고양시지역위원회",
+    "url": "https://www.basicincomeparty.kr/bikr/notice/9337",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "경기",
+    "level": "local",
+    "name": "부천시지역위원회",
+    "url": "https://www.basicincomeparty.kr/bikr/notice/9337",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "경기",
+    "level": "local",
+    "name": "수원시지역위원회",
+    "url": "https://www.basicincomeparty.kr/bikr/notice/9337",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "경기",
+    "level": "local",
+    "name": "안산시(갑)지역위원회",
+    "url": "https://www.basicincomeparty.kr/bikr/notice/9337",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "경기",
+    "level": "local",
+    "name": "안산시(을)지역위원회",
+    "url": "https://www.basicincomeparty.kr/bikr/notice/9337",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "강원",
+    "level": "local",
+    "name": "원주시횡성군지역위원회",
+    "url": "https://www.basicincomeparty.kr/bikr/notice/9337",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "강원",
+    "level": "local",
+    "name": "태백시정선군지역위원회",
+    "url": "https://www.basicincomeparty.kr/bikr/notice/9337",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "강원",
+    "level": "local",
+    "name": "춘천시홍천군지역위원회",
+    "url": "https://www.basicincomeparty.kr/bikr/notice/9337",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "충남",
+    "level": "local",
+    "name": "당진시지역위원회",
+    "url": "https://www.basicincomeparty.kr/bikr/notice/9337",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "충남",
+    "level": "local",
+    "name": "청양군지역위원회",
+    "url": "https://www.basicincomeparty.kr/bikr/notice/9337",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "전북",
+    "level": "local",
+    "name": "군산시지역위원회",
+    "url": "https://www.basicincomeparty.kr/bikr/notice/9337",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "전북",
+    "level": "local",
+    "name": "완주군지역위원회",
+    "url": "https://www.basicincomeparty.kr/bikr/notice/9337",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "전북",
+    "level": "local",
+    "name": "임실군지역위원회",
+    "url": "https://www.basicincomeparty.kr/bikr/notice/9337",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "전북",
+    "level": "local",
+    "name": "진안군지역위원회",
+    "url": "https://www.basicincomeparty.kr/bikr/notice/9337",
+    "type": "조직 명부"
+  },
+  {
+    "party": "basic",
+    "region": "제주",
+    "level": "local",
+    "name": "제주시갑지역위원회",
+    "url": "https://www.basicincomeparty.kr/bikr/notice/9337",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "서울",
+    "level": "local",
+    "name": "성북구 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "서울",
+    "level": "local",
+    "name": "서대문구 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "서울",
+    "level": "local",
+    "name": "마포구 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "서울",
+    "level": "local",
+    "name": "강서구 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "서울",
+    "level": "local",
+    "name": "구로구 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "서울",
+    "level": "local",
+    "name": "영등포구 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "서울",
+    "level": "local",
+    "name": "관악구 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "서울",
+    "level": "local",
+    "name": "송파구 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "전남",
+    "level": "local",
+    "name": "여수시 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "전남",
+    "level": "local",
+    "name": "순천시 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "전남",
+    "level": "local",
+    "name": "광양시 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "전남",
+    "level": "local",
+    "name": "나주시 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "전남",
+    "level": "local",
+    "name": "화순군 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "전남",
+    "level": "local",
+    "name": "담양군 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "전남",
+    "level": "local",
+    "name": "함평군 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "전남",
+    "level": "local",
+    "name": "영암무안 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "전남",
+    "level": "local",
+    "name": "신안군 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "광주",
+    "level": "local",
+    "name": "광산구 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "부산",
+    "level": "local",
+    "name": "사하구 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "대구",
+    "level": "local",
+    "name": "수성구 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "인천",
+    "level": "local",
+    "name": "검단구 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "인천",
+    "level": "local",
+    "name": "계양구 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "인천",
+    "level": "local",
+    "name": "서해구 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "인천",
+    "level": "local",
+    "name": "영종구 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "인천",
+    "level": "local",
+    "name": "제물포구 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "대전",
+    "level": "local",
+    "name": "서구 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "울산",
+    "level": "local",
+    "name": "울주군 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "경기",
+    "level": "local",
+    "name": "부천시 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "경기",
+    "level": "local",
+    "name": "평택시 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "경기",
+    "level": "local",
+    "name": "동두천·양주·연천 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "경기",
+    "level": "local",
+    "name": "고양시 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "경기",
+    "level": "local",
+    "name": "오산시 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "경기",
+    "level": "local",
+    "name": "시흥시 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "경기",
+    "level": "local",
+    "name": "용인시 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "경기",
+    "level": "local",
+    "name": "여주·양평 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "강원",
+    "level": "local",
+    "name": "원주시 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "강원",
+    "level": "local",
+    "name": "강릉시 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "충북",
+    "level": "local",
+    "name": "청주시 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "전북",
+    "level": "local",
+    "name": "전주시 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "전북",
+    "level": "local",
+    "name": "군산시 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "전북",
+    "level": "local",
+    "name": "김제시 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "전북",
+    "level": "local",
+    "name": "부안군 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "전북",
+    "level": "local",
+    "name": "익산시 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "전북",
+    "level": "local",
+    "name": "정읍시 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "전북",
+    "level": "local",
+    "name": "고창군 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "전북",
+    "level": "local",
+    "name": "남원·임실·순창 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "전북",
+    "level": "local",
+    "name": "장수·무주·진안 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/8681",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "서울",
+    "level": "local",
+    "name": "강북구 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/9725",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "서울",
+    "level": "local",
+    "name": "은평구 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/9725",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "서울",
+    "level": "local",
+    "name": "금천구 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/9725",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "광주",
+    "level": "local",
+    "name": "서구 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/9725",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "광주",
+    "level": "local",
+    "name": "남구 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/9725",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "광주",
+    "level": "local",
+    "name": "북구 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/9725",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "전남",
+    "level": "local",
+    "name": "목포시 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/9725",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "전남",
+    "level": "local",
+    "name": "곡성군 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/9725",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "전남",
+    "level": "local",
+    "name": "구례군 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/9725",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "전남",
+    "level": "local",
+    "name": "장성군 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/9725",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "인천",
+    "level": "local",
+    "name": "미추홀구 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/9725",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "인천",
+    "level": "local",
+    "name": "연수구 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/9725",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "세종",
+    "level": "local",
+    "name": "세종시 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/9725",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "경기",
+    "level": "local",
+    "name": "김포시 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/9725",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "충남",
+    "level": "local",
+    "name": "천안시 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/9725",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "충남",
+    "level": "local",
+    "name": "공주·부여·청양 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/9725",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "충남",
+    "level": "local",
+    "name": "홍성·예산 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/9725",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "전북",
+    "level": "local",
+    "name": "완주군 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/9725",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "경남",
+    "level": "local",
+    "name": "창원시 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/9725",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "경남",
+    "level": "local",
+    "name": "김해시 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/9725",
+    "type": "조직 명부"
+  },
+  {
+    "party": "rebuild",
+    "region": "경남",
+    "level": "local",
+    "name": "양산시 지역위원회",
+    "url": "https://rebuildingkoreaparty.kr/news/notice/9725",
+    "type": "조직 명부"
+  },
+  {
+    "party": "reform",
+    "region": "경기",
+    "level": "local",
+    "name": "용인정 당원협의회",
+    "url": "https://reformparty.kr/news/press/210751",
+    "type": "공식 안내"
+  },
+  {
+    "party": "reform",
+    "region": "경기",
+    "level": "local",
+    "name": "의왕·과천 조직위원장 임명 안내",
+    "url": "https://reformparty.kr/news/press/210751",
+    "type": "공식 안내"
+  },
+  {
+    "party": "basic",
+    "region": "서울",
+    "level": "regional",
+    "name": "서울시당 행사 소식",
+    "url": "https://www.basicincomeparty.kr/bikr/events?sfl=wr_name%2C1&stx=%EC%84%9C%EC%9A%B8%EC%8B%9C%EB%8B%B9",
+    "type": "지역 소식"
+  },
+  {
+    "party": "basic",
+    "region": "광주",
+    "level": "regional",
+    "name": "전남광주시당 행사 소식",
+    "url": "https://www.basicincomeparty.kr/bikr/events?sfl=wr_name%2C1&stx=%EC%A0%84%EB%82%A8%EA%B4%91%EC%A3%BC%EC%8B%9C%EB%8B%B9",
+    "type": "지역 소식"
+  },
+  {
+    "party": "basic",
+    "region": "전남",
+    "level": "regional",
+    "name": "전남광주시당 행사 소식",
+    "url": "https://www.basicincomeparty.kr/bikr/events?sfl=wr_name%2C1&stx=%EC%A0%84%EB%82%A8%EA%B4%91%EC%A3%BC%EC%8B%9C%EB%8B%B9",
+    "type": "지역 소식"
+  },
+  {
+    "party": "basic",
+    "region": "대구",
+    "level": "regional",
+    "name": "대구시당 행사 소식",
+    "url": "https://www.basicincomeparty.kr/bikr/events?sfl=wr_name%2C1&stx=%EB%8C%80%EA%B5%AC%EC%8B%9C%EB%8B%B9",
+    "type": "지역 소식"
+  },
+  {
+    "party": "basic",
+    "region": "경기",
+    "level": "regional",
+    "name": "경기도당 행사 소식",
+    "url": "https://www.basicincomeparty.kr/bikr/events?sfl=wr_name%2C1&stx=%EA%B2%BD%EA%B8%B0%EB%8F%84%EB%8B%B9",
+    "type": "지역 소식"
+  },
+  {
+    "party": "reform",
+    "region": "경기",
+    "level": "local",
+    "name": "용인병 조직위원장 인준 안내",
+    "url": "https://reformparty.kr/news/press/210078",
+    "type": "공식 안내"
+  },
+  {
+    "party": "reform",
+    "region": "경기",
+    "level": "local",
+    "name": "수원정 당원협의회",
+    "url": "https://reformparty.kr/news/press/210078",
+    "type": "공식 안내"
+  }
+]

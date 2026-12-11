@@ -1,0 +1,3098 @@
+[
+  {
+    "party": "ppp",
+    "region": "",
+    "level": "central",
+    "name": "국민의힘 중앙당",
+    "url": "https://www.peoplepowerparty.kr/",
+    "type": "홈페이지"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "regional",
+    "name": "국민의힘 서울시당",
+    "url": "https://seoulpeoplepowerparty.kr/",
+    "type": "홈페이지"
+  },
+  {
+    "party": "ppp",
+    "region": "부산",
+    "level": "regional",
+    "name": "국민의힘 부산시당",
+    "url": "http://busanpeoplepowerparty.kr/",
+    "type": "홈페이지"
+  },
+  {
+    "party": "ppp",
+    "region": "대구",
+    "level": "regional",
+    "name": "국민의힘 대구시당",
+    "url": "https://www.pppdaegu.kr",
+    "type": "홈페이지"
+  },
+  {
+    "party": "ppp",
+    "region": "인천",
+    "level": "regional",
+    "name": "국민의힘 인천시당",
+    "url": "http://iden01.cafe24.com/",
+    "type": "홈페이지"
+  },
+  {
+    "party": "ppp",
+    "region": "광주",
+    "level": "regional",
+    "name": "국민의힘 전남광주통합특별시당",
+    "url": "https://cafe.naver.com/jeonnam061",
+    "type": "공식 채널"
+  },
+  {
+    "party": "ppp",
+    "region": "대전",
+    "level": "regional",
+    "name": "국민의힘 대전시당",
+    "url": "https://www.peoplepowerparty.kr/about/people_chrman?sido=%EB%8C%80%EC%A0%84",
+    "type": "공식 안내"
+  },
+  {
+    "party": "ppp",
+    "region": "울산",
+    "level": "regional",
+    "name": "국민의힘 울산시당",
+    "url": "http://ulsanppp.kr/",
+    "type": "홈페이지"
+  },
+  {
+    "party": "ppp",
+    "region": "세종",
+    "level": "regional",
+    "name": "국민의힘 세종시당",
+    "url": "https://blog.naver.com/peoplepowerparty_sj",
+    "type": "공식 채널"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "regional",
+    "name": "국민의힘 경기도당",
+    "url": "http://visiongg.com/",
+    "type": "홈페이지"
+  },
+  {
+    "party": "ppp",
+    "region": "강원",
+    "level": "regional",
+    "name": "국민의힘 강원특별자치도당",
+    "url": "https://hangangwon.org/",
+    "type": "홈페이지"
+  },
+  {
+    "party": "ppp",
+    "region": "충북",
+    "level": "regional",
+    "name": "국민의힘 충북도당",
+    "url": "https://www.peoplepowerpartychungbuk.kr/default/",
+    "type": "홈페이지"
+  },
+  {
+    "party": "ppp",
+    "region": "충남",
+    "level": "regional",
+    "name": "국민의힘 충남도당",
+    "url": "https://chungnampeoplepowerparty.kr/",
+    "type": "홈페이지"
+  },
+  {
+    "party": "ppp",
+    "region": "전북",
+    "level": "regional",
+    "name": "국민의힘 전북특별자치도당",
+    "url": "https://cafe.naver.com/peoplepowerpartyjb",
+    "type": "공식 채널"
+  },
+  {
+    "party": "ppp",
+    "region": "전남",
+    "level": "regional",
+    "name": "국민의힘 전남광주통합특별시당",
+    "url": "https://cafe.naver.com/jeonnam061",
+    "type": "공식 채널"
+  },
+  {
+    "party": "ppp",
+    "region": "경북",
+    "level": "regional",
+    "name": "국민의힘 경북도당",
+    "url": "https://www.gbpeoplepowerparty.kr",
+    "type": "홈페이지"
+  },
+  {
+    "party": "ppp",
+    "region": "경남",
+    "level": "regional",
+    "name": "국민의힘 경남도당",
+    "url": "http://gyeongnampeoplepowerparty.kr/",
+    "type": "홈페이지"
+  },
+  {
+    "party": "ppp",
+    "region": "제주",
+    "level": "regional",
+    "name": "국민의힘 제주도당",
+    "url": "http://www.jeju-peoplepowerparty.kr/index.php",
+    "type": "홈페이지"
+  },
+  {
+    "party": "minjoo",
+    "region": "",
+    "level": "central",
+    "name": "더불어민주당 중앙당",
+    "url": "https://theminjoo.kr/main/",
+    "type": "홈페이지"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "regional",
+    "name": "더불어민주당 서울시당",
+    "url": "http://seoul.theminjoo.kr/",
+    "type": "홈페이지"
+  },
+  {
+    "party": "minjoo",
+    "region": "부산",
+    "level": "regional",
+    "name": "더불어민주당 부산시당",
+    "url": "https://busan.theminjoo.kr/party/",
+    "type": "홈페이지"
+  },
+  {
+    "party": "minjoo",
+    "region": "대구",
+    "level": "regional",
+    "name": "더불어민주당 대구시당",
+    "url": "https://theminjoodaegu.co.kr/",
+    "type": "홈페이지"
+  },
+  {
+    "party": "minjoo",
+    "region": "인천",
+    "level": "regional",
+    "name": "더불어민주당 인천시당",
+    "url": "https://incheon.theminjoo.kr/party/sub/introduce/organization.php",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "광주",
+    "level": "regional",
+    "name": "더불어민주당 전남광주통합특별시당",
+    "url": "https://jnminjoo.kr/",
+    "type": "홈페이지"
+  },
+  {
+    "party": "minjoo",
+    "region": "대전",
+    "level": "regional",
+    "name": "더불어민주당 대전시당",
+    "url": "https://daejeon.theminjoo.kr/party/",
+    "type": "홈페이지"
+  },
+  {
+    "party": "minjoo",
+    "region": "울산",
+    "level": "regional",
+    "name": "더불어민주당 울산시당",
+    "url": "https://ulsan.theminjoo.kr/party/",
+    "type": "홈페이지"
+  },
+  {
+    "party": "minjoo",
+    "region": "세종",
+    "level": "regional",
+    "name": "더불어민주당 세종시당",
+    "url": "https://sejong.theminjoo.kr/party/sub/introduce/organization.php",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "regional",
+    "name": "더불어민주당 경기도당",
+    "url": "https://www.minjookg.kr/main/index.php",
+    "type": "홈페이지"
+  },
+  {
+    "party": "minjoo",
+    "region": "강원",
+    "level": "regional",
+    "name": "더불어민주당 강원특별자치도당",
+    "url": "https://www.gwminjoo.kr/portal/index",
+    "type": "홈페이지"
+  },
+  {
+    "party": "minjoo",
+    "region": "충북",
+    "level": "regional",
+    "name": "더불어민주당 충북도당",
+    "url": "https://chungbuk.theminjoo.kr/party/",
+    "type": "홈페이지"
+  },
+  {
+    "party": "minjoo",
+    "region": "충남",
+    "level": "regional",
+    "name": "더불어민주당 충남도당",
+    "url": "https://chungnam.theminjoo.kr/party/",
+    "type": "홈페이지"
+  },
+  {
+    "party": "minjoo",
+    "region": "전북",
+    "level": "regional",
+    "name": "더불어민주당 전북특별자치도당",
+    "url": "https://jeonbuk.theminjoo.kr/party/",
+    "type": "홈페이지"
+  },
+  {
+    "party": "minjoo",
+    "region": "전남",
+    "level": "regional",
+    "name": "더불어민주당 전남광주통합특별시당",
+    "url": "https://jnminjoo.kr/",
+    "type": "홈페이지"
+  },
+  {
+    "party": "minjoo",
+    "region": "경북",
+    "level": "regional",
+    "name": "더불어민주당 경북도당",
+    "url": "http://theminjookb.kr/",
+    "type": "홈페이지"
+  },
+  {
+    "party": "minjoo",
+    "region": "경남",
+    "level": "regional",
+    "name": "더불어민주당 경남도당",
+    "url": "http://minjoogn.or.kr/main/main.php",
+    "type": "홈페이지"
+  },
+  {
+    "party": "minjoo",
+    "region": "제주",
+    "level": "regional",
+    "name": "더불어민주당 제주특별자치도당",
+    "url": "https://goodjeju.org/index.php",
+    "type": "홈페이지"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "종로구 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "중구성동구갑 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "중구성동구을 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "용산구 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "광진구갑 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "광진구을 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "동대문구갑 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "동대문구을 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "중랑구갑 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "중랑구을 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "성북구갑 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "성북구을 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "강북구갑 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "강북구을 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "도봉구갑 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "도봉구을 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "노원구갑 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "노원구을 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "은평구갑 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "은평구을 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "서대문구갑 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "서대문구을 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "마포구갑 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "마포구을 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "양천구갑 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "양천구을 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "강서구갑 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "강서구을 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "강서구병 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "구로구갑 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "구로구을 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "금천구 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "영등포구갑 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "영등포구을 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "동작구갑 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "동작구을 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "관악구갑 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "관악구을 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "서초구갑 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "서초구을 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "강남구갑 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "강남구을 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "강남구병 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "송파구갑 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "송파구을 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "송파구병 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "강동구갑 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "서울",
+    "level": "local",
+    "name": "강동구을 지역위원회",
+    "url": "http://seoul.theminjoo.kr/bbs/board.php?bo_table=s5&sca=%EC%A7%80%EC%97%AD%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "수원시갑 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "수원시을 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "수원시병 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "수원시정 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "수원시무 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "성남시수정구 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "성남시중원구 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "성남시분당구갑 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "성남시분당구을 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "의정부시갑 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "의정부시을 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "안양시만안구 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "안양시동안구갑 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "안양시동안구을 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "부천시갑 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "부천시을 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "부천시병 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "광명시갑 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "광명시을 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "평택시갑 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "평택시을 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "평택시병 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "동두천시·양주시·연천군갑 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "동두천시·양주시·연천군을 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "안산시갑 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "안산시을 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "안산시병 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "고양시갑 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "고양시을 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "고양시병 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "고양시정 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "의왕시과천시 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "구리시 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "남양주시갑 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "남양주시을 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "남양주시병 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "오산시 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "시흥시갑 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "시흥시을 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "군포시 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "하남시갑 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "하남시을 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "용인시갑 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "용인시을 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "용인시병 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "용인시정 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "파주시갑 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "파주시을 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "이천시 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "안성시 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "김포시갑 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "김포시을 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "화성시갑 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "화성시을 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "화성시병 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "화성시정 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "광주시갑 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "광주시을 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "포천시가평군 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "minjoo",
+    "region": "경기",
+    "level": "local",
+    "name": "여주시양평군 지역위원회",
+    "url": "https://www.minjookg.kr/sub03_people/region_chairman.php",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경남",
+    "level": "local",
+    "name": "창원시의창구 당원협의회",
+    "url": "http://gyeongnampeoplepowerparty.kr/bbs/board.php?bo_table=people&sca=%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90+%EB%B0%8F+%EB%8B%B9%ED%98%91%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경남",
+    "level": "local",
+    "name": "창원시마산합포구 당원협의회",
+    "url": "http://gyeongnampeoplepowerparty.kr/bbs/board.php?bo_table=people&sca=%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90+%EB%B0%8F+%EB%8B%B9%ED%98%91%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경남",
+    "level": "local",
+    "name": "창원시마산회원구 당원협의회",
+    "url": "http://gyeongnampeoplepowerparty.kr/bbs/board.php?bo_table=people&sca=%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90+%EB%B0%8F+%EB%8B%B9%ED%98%91%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경남",
+    "level": "local",
+    "name": "창원시진해구 당원협의회",
+    "url": "http://gyeongnampeoplepowerparty.kr/bbs/board.php?bo_table=people&sca=%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90+%EB%B0%8F+%EB%8B%B9%ED%98%91%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경남",
+    "level": "local",
+    "name": "진주시갑 당원협의회",
+    "url": "http://gyeongnampeoplepowerparty.kr/bbs/board.php?bo_table=people&sca=%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90+%EB%B0%8F+%EB%8B%B9%ED%98%91%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경남",
+    "level": "local",
+    "name": "진주시을 당원협의회",
+    "url": "http://gyeongnampeoplepowerparty.kr/bbs/board.php?bo_table=people&sca=%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90+%EB%B0%8F+%EB%8B%B9%ED%98%91%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경남",
+    "level": "local",
+    "name": "통영시고성군 당원협의회",
+    "url": "http://gyeongnampeoplepowerparty.kr/bbs/board.php?bo_table=people&sca=%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90+%EB%B0%8F+%EB%8B%B9%ED%98%91%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경남",
+    "level": "local",
+    "name": "사천시남해군하동군 당원협의회",
+    "url": "http://gyeongnampeoplepowerparty.kr/bbs/board.php?bo_table=people&sca=%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90+%EB%B0%8F+%EB%8B%B9%ED%98%91%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경남",
+    "level": "local",
+    "name": "김해시갑 당원협의회",
+    "url": "http://gyeongnampeoplepowerparty.kr/bbs/board.php?bo_table=people&sca=%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90+%EB%B0%8F+%EB%8B%B9%ED%98%91%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경남",
+    "level": "local",
+    "name": "김해시을 당원협의회",
+    "url": "http://gyeongnampeoplepowerparty.kr/bbs/board.php?bo_table=people&sca=%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90+%EB%B0%8F+%EB%8B%B9%ED%98%91%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경남",
+    "level": "local",
+    "name": "밀양시의령군함안군창녕군 당원협의회",
+    "url": "http://gyeongnampeoplepowerparty.kr/bbs/board.php?bo_table=people&sca=%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90+%EB%B0%8F+%EB%8B%B9%ED%98%91%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경남",
+    "level": "local",
+    "name": "거제시 당원협의회",
+    "url": "http://gyeongnampeoplepowerparty.kr/bbs/board.php?bo_table=people&sca=%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90+%EB%B0%8F+%EB%8B%B9%ED%98%91%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경남",
+    "level": "local",
+    "name": "양산시갑 당원협의회",
+    "url": "http://gyeongnampeoplepowerparty.kr/bbs/board.php?bo_table=people&sca=%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90+%EB%B0%8F+%EB%8B%B9%ED%98%91%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경남",
+    "level": "local",
+    "name": "양산시을 당원협의회",
+    "url": "http://gyeongnampeoplepowerparty.kr/bbs/board.php?bo_table=people&sca=%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90+%EB%B0%8F+%EB%8B%B9%ED%98%91%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경남",
+    "level": "local",
+    "name": "산청군함양군거창군합천군 당원협의회",
+    "url": "http://gyeongnampeoplepowerparty.kr/bbs/board.php?bo_table=people&sca=%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90+%EB%B0%8F+%EB%8B%B9%ED%98%91%EC%9C%84%EC%9B%90%EC%9E%A5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "종로구 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "중구·성동구갑 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "중구·성동구을 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "용산구 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "광진구갑 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "광진구을 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "동대문구갑 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "동대문구을 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "중랑구갑 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "중랑구을 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1?page=2",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "성북구갑 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1?page=2",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "성북구을 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1?page=2",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "강북구갑 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1?page=2",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "강북구을 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1?page=2",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "도봉구갑 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1?page=2",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "도봉구을 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1?page=2",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "노원구갑 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1?page=2",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "노원구을 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1?page=2",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "은평구갑 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1?page=3",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "은평구을 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1?page=3",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "서대문구갑 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1?page=3",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "서대문구을 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1?page=3",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "마포구갑 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1?page=3",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "마포구을 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1?page=3",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "양천구갑 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1?page=3",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "양천구을 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1?page=3",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "강서구갑 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1?page=3",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "강서구을 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1?page=4",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "강서구병 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1?page=4",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "구로구갑 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1?page=4",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "구로구을 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1?page=4",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "금천구 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1?page=4",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "영등포구갑 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1?page=4",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "영등포구을 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1?page=4",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "동작구갑 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1?page=4",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "동작구을 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1?page=4",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "관악구갑 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1?page=5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "관악구을 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1?page=5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "서초구갑 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1?page=5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "서초구을 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1?page=5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "강남구갑 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1?page=5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "강남구을 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1?page=5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "강남구병 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1?page=5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "송파구갑 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1?page=5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "송파구을 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1?page=5",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "송파구병 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1?page=6",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "강동구갑 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1?page=6",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "서울",
+    "level": "local",
+    "name": "강동구을 당원협의회",
+    "url": "https://seoulpeoplepowerparty.kr/g5/member1?page=6",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "local",
+    "name": "수원시병 당원협의회",
+    "url": "http://visiongg.com/bbs/board.php?tbl=class1&mode=VIEW&num=513&category=&findType=&findWord=&sort1=&sort2=&page=1",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "local",
+    "name": "의정부시을 당원협의회",
+    "url": "http://visiongg.com/bbs/board.php?tbl=class1&mode=VIEW&num=512&category=&findType=&findWord=&sort1=&sort2=&page=1",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "local",
+    "name": "부천시갑 당원협의회",
+    "url": "http://visiongg.com/bbs/board.php?tbl=class1&mode=VIEW&num=511&category=&findType=&findWord=&sort1=&sort2=&page=1",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "local",
+    "name": "고양시갑 당원협의회",
+    "url": "http://visiongg.com/bbs/board.php?tbl=class1&mode=VIEW&num=509&category=&findType=&findWord=&sort1=&sort2=&page=1",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "local",
+    "name": "고양시정 당원협의회",
+    "url": "http://visiongg.com/bbs/board.php?tbl=class1&mode=VIEW&num=508&category=&findType=&findWord=&sort1=&sort2=&page=1",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "local",
+    "name": "부천시을 당원협의회",
+    "url": "http://visiongg.com/bbs/board.php?tbl=class1&mode=VIEW&num=507&category=&findType=&findWord=&sort1=&sort2=&page=1",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "local",
+    "name": "성남시분당구갑 당원협의회",
+    "url": "http://visiongg.com/bbs/board.php?tbl=class1&mode=VIEW&num=504&category=&findType=&findWord=&sort1=&sort2=&page=1",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "local",
+    "name": "성남시분당구을 당원협의회",
+    "url": "http://visiongg.com/bbs/board.php?tbl=class1&mode=VIEW&num=503&category=&findType=&findWord=&sort1=&sort2=&page=1",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "local",
+    "name": "의왕시과천시 당원협의회",
+    "url": "http://visiongg.com/bbs/board.php?tbl=class1&mode=VIEW&num=501&category=&findType=&findWord=&sort1=&sort2=&page=1",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "local",
+    "name": "용인시을 당원협의회",
+    "url": "http://visiongg.com/bbs/board.php?tbl=class1&mode=VIEW&num=489&category=&findType=&findWord=&sort1=&sort2=&page=1",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "local",
+    "name": "용인시병 당원협의회",
+    "url": "http://visiongg.com/bbs/board.php?tbl=class1&mode=VIEW&num=488&category=&findType=&findWord=&sort1=&sort2=&page=2",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "local",
+    "name": "용인시정 당원협의회",
+    "url": "http://visiongg.com/bbs/board.php?tbl=class1&mode=VIEW&num=487&category=&findType=&findWord=&sort1=&sort2=&page=2",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "local",
+    "name": "이천시 당원협의회",
+    "url": "http://visiongg.com/bbs/board.php?tbl=class1&mode=VIEW&num=486&category=&findType=&findWord=&sort1=&sort2=&page=2",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "local",
+    "name": "광주시갑 당원협의회",
+    "url": "http://visiongg.com/bbs/board.php?tbl=class1&mode=VIEW&num=485&category=&findType=&findWord=&sort1=&sort2=&page=2",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "local",
+    "name": "광주시을 당원협의회",
+    "url": "http://visiongg.com/bbs/board.php?tbl=class1&mode=VIEW&num=471&category=&findType=&findWord=&sort1=&sort2=&page=2",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "local",
+    "name": "동두천시양주시연천군갑 당원협의회",
+    "url": "http://visiongg.com/bbs/board.php?tbl=class1&mode=VIEW&num=470&category=&findType=&findWord=&sort1=&sort2=&page=2",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "local",
+    "name": "동두천시양주시연천군을 당원협의회",
+    "url": "http://visiongg.com/bbs/board.php?tbl=class1&mode=VIEW&num=469&category=&findType=&findWord=&sort1=&sort2=&page=2",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "local",
+    "name": "고양시을 당원협의회",
+    "url": "http://visiongg.com/bbs/board.php?tbl=class1&mode=VIEW&num=468&category=&findType=&findWord=&sort1=&sort2=&page=2",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "local",
+    "name": "구리시 당원협의회",
+    "url": "http://visiongg.com/bbs/board.php?tbl=class1&mode=VIEW&num=465&category=&findType=&findWord=&sort1=&sort2=&page=2",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "local",
+    "name": "남양주시갑 당원협의회",
+    "url": "http://visiongg.com/bbs/board.php?tbl=class1&mode=VIEW&num=464&category=&findType=&findWord=&sort1=&sort2=&page=2",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "local",
+    "name": "파주시을 당원협의회",
+    "url": "http://visiongg.com/bbs/board.php?tbl=class1&mode=VIEW&num=460&category=&findType=&findWord=&sort1=&sort2=&page=3",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "local",
+    "name": "포천시가평군 당원협의회",
+    "url": "http://visiongg.com/bbs/board.php?tbl=class1&mode=VIEW&num=459&category=&findType=&findWord=&sort1=&sort2=&page=3",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "local",
+    "name": "수원시갑 당원협의회",
+    "url": "http://visiongg.com/bbs/board.php?tbl=class1&mode=VIEW&num=458&category=&findType=&findWord=&sort1=&sort2=&page=3",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "local",
+    "name": "수원시을 당원협의회",
+    "url": "http://visiongg.com/bbs/board.php?tbl=class1&mode=VIEW&num=457&category=&findType=&findWord=&sort1=&sort2=&page=3",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "local",
+    "name": "수원시정 당원협의회",
+    "url": "http://visiongg.com/bbs/board.php?tbl=class1&mode=VIEW&num=454&category=&findType=&findWord=&sort1=&sort2=&page=3",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "local",
+    "name": "수원시무 당원협의회",
+    "url": "http://visiongg.com/bbs/board.php?tbl=class1&mode=VIEW&num=453&category=&findType=&findWord=&sort1=&sort2=&page=3",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "local",
+    "name": "평택시갑 당원협의회",
+    "url": "http://visiongg.com/bbs/board.php?tbl=class1&mode=VIEW&num=452&category=&findType=&findWord=&sort1=&sort2=&page=3",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "local",
+    "name": "안산시을 당원협의회",
+    "url": "http://visiongg.com/bbs/board.php?tbl=class1&mode=VIEW&num=449&category=&findType=&findWord=&sort1=&sort2=&page=3",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "local",
+    "name": "화성시갑 당원협의회",
+    "url": "http://visiongg.com/bbs/board.php?tbl=class1&mode=VIEW&num=447&category=&findType=&findWord=&sort1=&sort2=&page=3",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "local",
+    "name": "화성시을 당원협의회",
+    "url": "http://visiongg.com/bbs/board.php?tbl=class1&mode=VIEW&num=446&category=&findType=&findWord=&sort1=&sort2=&page=3",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "local",
+    "name": "화성시병 당원협의회",
+    "url": "http://visiongg.com/bbs/board.php?tbl=class1&mode=VIEW&num=444&category=&findType=&findWord=&sort1=&sort2=&page=4",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "local",
+    "name": "안양시동안구갑 당원협의회",
+    "url": "http://visiongg.com/bbs/board.php?tbl=class1&mode=VIEW&num=441&category=&findType=&findWord=&sort1=&sort2=&page=4",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "local",
+    "name": "안양시동안구을 당원협의회",
+    "url": "http://visiongg.com/bbs/board.php?tbl=class1&mode=VIEW&num=440&category=&findType=&findWord=&sort1=&sort2=&page=4",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "local",
+    "name": "광명시갑 당원협의회",
+    "url": "http://visiongg.com/bbs/board.php?tbl=class1&mode=VIEW&num=436&category=&findType=&findWord=&sort1=&sort2=&page=4",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "local",
+    "name": "광명시을 당원협의회",
+    "url": "http://visiongg.com/bbs/board.php?tbl=class1&mode=VIEW&num=435&category=&findType=&findWord=&sort1=&sort2=&page=4",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "local",
+    "name": "시흥시갑 당원협의회",
+    "url": "http://visiongg.com/bbs/board.php?tbl=class1&mode=VIEW&num=434&category=&findType=&findWord=&sort1=&sort2=&page=4",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "local",
+    "name": "시흥시을 당원협의회",
+    "url": "http://visiongg.com/bbs/board.php?tbl=class1&mode=VIEW&num=433&category=&findType=&findWord=&sort1=&sort2=&page=4",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "local",
+    "name": "군포시 당원협의회",
+    "url": "http://visiongg.com/bbs/board.php?tbl=class1&mode=VIEW&num=432&category=&findType=&findWord=&sort1=&sort2=&page=4",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "local",
+    "name": "김포시갑 당원협의회",
+    "url": "http://visiongg.com/bbs/board.php?tbl=class1&mode=VIEW&num=431&category=&findType=&findWord=&sort1=&sort2=&page=4",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "경기",
+    "level": "local",
+    "name": "여주시양평군 당원협의회",
+    "url": "http://visiongg.com/bbs/board.php?tbl=class1&mode=VIEW&num=418&category=&findType=&findWord=&sort1=&sort2=&page=4",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "충남",
+    "level": "local",
+    "name": "홍성/예산 당원협의회",
+    "url": "https://chungnampeoplepowerparty.kr/organization/",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "충남",
+    "level": "local",
+    "name": "서산/태안 당원협의회",
+    "url": "https://chungnampeoplepowerparty.kr/organization/",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "충남",
+    "level": "local",
+    "name": "보령/서천 당원협의회",
+    "url": "https://chungnampeoplepowerparty.kr/organization/",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "충남",
+    "level": "local",
+    "name": "공주/부여/청양 당원협의회",
+    "url": "https://chungnampeoplepowerparty.kr/organization/",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "충남",
+    "level": "local",
+    "name": "천안 갑 당원협의회",
+    "url": "https://chungnampeoplepowerparty.kr/organization/",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "충남",
+    "level": "local",
+    "name": "천안 을 당원협의회",
+    "url": "https://chungnampeoplepowerparty.kr/organization/",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "충남",
+    "level": "local",
+    "name": "천안 병 당원협의회",
+    "url": "https://chungnampeoplepowerparty.kr/organization/",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "충남",
+    "level": "local",
+    "name": "논산/계룡/금산 당원협의회",
+    "url": "https://chungnampeoplepowerparty.kr/organization/",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "충남",
+    "level": "local",
+    "name": "아산 갑 당원협의회",
+    "url": "https://chungnampeoplepowerparty.kr/organization/",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "충남",
+    "level": "local",
+    "name": "아산 을 당원협의회",
+    "url": "https://chungnampeoplepowerparty.kr/organization/",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "충남",
+    "level": "local",
+    "name": "당진 당원협의회",
+    "url": "https://chungnampeoplepowerparty.kr/organization/",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "충북",
+    "level": "local",
+    "name": "청주 흥덕 당원협의회",
+    "url": "https://www.peoplepowerpartychungbuk.kr/default/02/02.php?tit=02&sub=02",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "충북",
+    "level": "local",
+    "name": "청주 청원 당원협의회",
+    "url": "https://www.peoplepowerpartychungbuk.kr/default/02/02.php?tit=02&sub=02",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "충북",
+    "level": "local",
+    "name": "청주 상당 당원협의회",
+    "url": "https://www.peoplepowerpartychungbuk.kr/default/02/02.php?tit=02&sub=02",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "충북",
+    "level": "local",
+    "name": "청주 서원 당원협의회",
+    "url": "https://www.peoplepowerpartychungbuk.kr/default/02/02.php?tit=02&sub=02",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "충북",
+    "level": "local",
+    "name": "충주 당원협의회",
+    "url": "https://www.peoplepowerpartychungbuk.kr/default/02/02.php?tit=02&sub=02",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "충북",
+    "level": "local",
+    "name": "제천·단양 당원협의회",
+    "url": "https://www.peoplepowerpartychungbuk.kr/default/02/02.php?tit=02&sub=02",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "충북",
+    "level": "local",
+    "name": "증평·진천·음성 당원협의회",
+    "url": "https://www.peoplepowerpartychungbuk.kr/default/02/02.php?tit=02&sub=02",
+    "type": "조직 명부"
+  },
+  {
+    "party": "ppp",
+    "region": "부산",
+    "level": "local",
+    "name": "중구영도구 당원협의회",
+    "url": "http://busanpeoplepowerparty.kr/bbs/board.php?bo_table=area&sca=%EC%A4%91%EA%B5%AC%EC%98%81%EB%8F%84%EA%B5%AC",
+    "type": "지역 소식"
+  },
+  {
+    "party": "ppp",
+    "region": "부산",
+    "level": "local",
+    "name": "서구동구 당원협의회",
+    "url": "http://busanpeoplepowerparty.kr/bbs/board.php?bo_table=area&sca=%EC%84%9C%EA%B5%AC%EB%8F%99%EA%B5%AC",
+    "type": "지역 소식"
+  },
+  {
+    "party": "ppp",
+    "region": "부산",
+    "level": "local",
+    "name": "부산진구갑 당원협의회",
+    "url": "http://busanpeoplepowerparty.kr/bbs/board.php?bo_table=area&sca=%EB%B6%80%EC%82%B0%EC%A7%84%EA%B5%AC%EA%B0%91",
+    "type": "지역 소식"
+  },
+  {
+    "party": "ppp",
+    "region": "부산",
+    "level": "local",
+    "name": "부산진구을 당원협의회",
+    "url": "http://busanpeoplepowerparty.kr/bbs/board.php?bo_table=area&sca=%EB%B6%80%EC%82%B0%EC%A7%84%EA%B5%AC%EC%9D%84",
+    "type": "지역 소식"
+  },
+  {
+    "party": "ppp",
+    "region": "부산",
+    "level": "local",
+    "name": "동래구 당원협의회",
+    "url": "http://busanpeoplepowerparty.kr/bbs/board.php?bo_table=area&sca=%EB%8F%99%EB%9E%98%EA%B5%AC",
+    "type": "지역 소식"
+  },
+  {
+    "party": "ppp",
+    "region": "부산",
+    "level": "local",
+    "name": "남구 당원협의회",
+    "url": "http://busanpeoplepowerparty.kr/bbs/board.php?bo_table=area&sca=%EB%82%A8%EA%B5%AC",
+    "type": "지역 소식"
+  },
+  {
+    "party": "ppp",
+    "region": "부산",
+    "level": "local",
+    "name": "북구갑 당원협의회",
+    "url": "http://busanpeoplepowerparty.kr/bbs/board.php?bo_table=area&sca=%EB%B6%81%EA%B5%AC%EA%B0%91",
+    "type": "지역 소식"
+  },
+  {
+    "party": "ppp",
+    "region": "부산",
+    "level": "local",
+    "name": "북구을 당원협의회",
+    "url": "http://busanpeoplepowerparty.kr/bbs/board.php?bo_table=area&sca=%EB%B6%81%EA%B5%AC%EC%9D%84",
+    "type": "지역 소식"
+  },
+  {
+    "party": "ppp",
+    "region": "부산",
+    "level": "local",
+    "name": "해운대구갑 당원협의회",
+    "url": "http://busanpeoplepowerparty.kr/bbs/board.php?bo_table=area&sca=%ED%95%B4%EC%9A%B4%EB%8C%80%EA%B5%AC%EA%B0%91",
+    "type": "지역 소식"
+  },
+  {
+    "party": "ppp",
+    "region": "부산",
+    "level": "local",
+    "name": "해운대구을 당원협의회",
+    "url": "http://busanpeoplepowerparty.kr/bbs/board.php?bo_table=area&sca=%ED%95%B4%EC%9A%B4%EB%8C%80%EA%B5%AC%EC%9D%84",
+    "type": "지역 소식"
+  },
+  {
+    "party": "ppp",
+    "region": "부산",
+    "level": "local",
+    "name": "사하구갑 당원협의회",
+    "url": "http://busanpeoplepowerparty.kr/bbs/board.php?bo_table=area&sca=%EC%82%AC%ED%95%98%EA%B5%AC%EA%B0%91",
+    "type": "지역 소식"
+  },
+  {
+    "party": "ppp",
+    "region": "부산",
+    "level": "local",
+    "name": "사하구을 당원협의회",
+    "url": "http://busanpeoplepowerparty.kr/bbs/board.php?bo_table=area&sca=%EC%82%AC%ED%95%98%EA%B5%AC%EC%9D%84",
+    "type": "지역 소식"
+  },
+  {
+    "party": "ppp",
+    "region": "부산",
+    "level": "local",
+    "name": "금정구 당원협의회",
+    "url": "http://busanpeoplepowerparty.kr/bbs/board.php?bo_table=area&sca=%EA%B8%88%EC%A0%95%EA%B5%AC",
+    "type": "지역 소식"
+  },
+  {
+    "party": "ppp",
+    "region": "부산",
+    "level": "local",
+    "name": "강서구 당원협의회",
+    "url": "http://busanpeoplepowerparty.kr/bbs/board.php?bo_table=area&sca=%EA%B0%95%EC%84%9C%EA%B5%AC",
+    "type": "지역 소식"
+  },
+  {
+    "party": "ppp",
+    "region": "부산",
+    "level": "local",
+    "name": "연제구 당원협의회",
+    "url": "http://busanpeoplepowerparty.kr/bbs/board.php?bo_table=area&sca=%EC%97%B0%EC%A0%9C%EA%B5%AC",
+    "type": "지역 소식"
+  },
+  {
+    "party": "ppp",
+    "region": "부산",
+    "level": "local",
+    "name": "수영구 당원협의회",
+    "url": "http://busanpeoplepowerparty.kr/bbs/board.php?bo_table=area&sca=%EC%88%98%EC%98%81%EA%B5%AC",
+    "type": "지역 소식"
+  },
+  {
+    "party": "ppp",
+    "region": "부산",
+    "level": "local",
+    "name": "사상구 당원협의회",
+    "url": "http://busanpeoplepowerparty.kr/bbs/board.php?bo_table=area&sca=%EC%82%AC%EC%83%81%EA%B5%AC",
+    "type": "지역 소식"
+  },
+  {
+    "party": "ppp",
+    "region": "부산",
+    "level": "local",
+    "name": "기장군 당원협의회",
+    "url": "http://busanpeoplepowerparty.kr/bbs/board.php?bo_table=area&sca=%EA%B8%B0%EC%9E%A5%EA%B5%B0",
+    "type": "지역 소식"
+  },
+  {
+    "party": "minjoo",
+    "region": "경북",
+    "level": "local",
+    "name": "경주 지역위원회",
+    "url": "http://theminjookb.kr/%ec%a7%80%ec%97%ad%ec%9c%84%ec%9b%90%ed%9a%8c/%ec%a7%80%ec%97%ad%ec%9c%84%ec%9b%90%ed%9a%8c-%ec%86%8c%ec%8b%9d/%ea%b2%bd%ec%a3%bc/",
+    "type": "지역 소식"
+  },
+  {
+    "party": "minjoo",
+    "region": "경북",
+    "level": "local",
+    "name": "경산 지역위원회",
+    "url": "http://theminjookb.kr/%ec%a7%80%ec%97%ad%ec%9c%84%ec%9b%90%ed%9a%8c/%ec%a7%80%ec%97%ad%ec%9c%84%ec%9b%90%ed%9a%8c-%ec%86%8c%ec%8b%9d/%ea%b2%bd%ec%82%b0/",
+    "type": "지역 소식"
+  },
+  {
+    "party": "minjoo",
+    "region": "경북",
+    "level": "local",
+    "name": "고령·성주·칠곡 지역위원회",
+    "url": "http://theminjookb.kr/%ec%a7%80%ec%97%ad%ec%9c%84%ec%9b%90%ed%9a%8c/%ec%a7%80%ec%97%ad%ec%9c%84%ec%9b%90%ed%9a%8c-%ec%86%8c%ec%8b%9d/%ea%b3%a0%eb%a0%b9%e3%86%8d%ec%84%b1%ec%a3%bc%e3%86%8d%ec%b9%a0%ea%b3%a1/",
+    "type": "지역 소식"
+  },
+  {
+    "party": "minjoo",
+    "region": "경북",
+    "level": "local",
+    "name": "구미 갑 지역위원회",
+    "url": "http://theminjookb.kr/%ec%a7%80%ec%97%ad%ec%9c%84%ec%9b%90%ed%9a%8c/%ec%a7%80%ec%97%ad%ec%9c%84%ec%9b%90%ed%9a%8c-%ec%86%8c%ec%8b%9d/%ea%b5%ac%eb%af%b8-%ea%b0%91/",
+    "type": "지역 소식"
+  },
+  {
+    "party": "minjoo",
+    "region": "경북",
+    "level": "local",
+    "name": "구미 을 지역위원회",
+    "url": "http://theminjookb.kr/%ec%a7%80%ec%97%ad%ec%9c%84%ec%9b%90%ed%9a%8c/%ec%a7%80%ec%97%ad%ec%9c%84%ec%9b%90%ed%9a%8c-%ec%86%8c%ec%8b%9d/%ea%b5%ac%eb%af%b8-%ec%9d%84/",
+    "type": "지역 소식"
+  },
+  {
+    "party": "minjoo",
+    "region": "경북",
+    "level": "local",
+    "name": "김천 지역위원회",
+    "url": "http://theminjookb.kr/%ec%a7%80%ec%97%ad%ec%9c%84%ec%9b%90%ed%9a%8c/%ec%a7%80%ec%97%ad%ec%9c%84%ec%9b%90%ed%9a%8c-%ec%86%8c%ec%8b%9d/%ea%b9%80%ec%b2%9c/",
+    "type": "지역 소식"
+  },
+  {
+    "party": "minjoo",
+    "region": "경북",
+    "level": "local",
+    "name": "상주·문경 지역위원회",
+    "url": "http://theminjookb.kr/%ec%a7%80%ec%97%ad%ec%9c%84%ec%9b%90%ed%9a%8c/%ec%a7%80%ec%97%ad%ec%9c%84%ec%9b%90%ed%9a%8c-%ec%86%8c%ec%8b%9d/%ec%83%81%ec%a3%bc%e3%86%8d%eb%ac%b8%ea%b2%bd/",
+    "type": "지역 소식"
+  },
+  {
+    "party": "minjoo",
+    "region": "경북",
+    "level": "local",
+    "name": "안동·예천 지역위원회",
+    "url": "http://theminjookb.kr/%ec%a7%80%ec%97%ad%ec%9c%84%ec%9b%90%ed%9a%8c/%ec%a7%80%ec%97%ad%ec%9c%84%ec%9b%90%ed%9a%8c-%ec%86%8c%ec%8b%9d/%ec%95%88%eb%8f%99%e3%86%8d%ec%98%88%ec%b2%9c/",
+    "type": "지역 소식"
+  },
+  {
+    "party": "minjoo",
+    "region": "경북",
+    "level": "local",
+    "name": "영주·영양·봉화 지역위원회",
+    "url": "http://theminjookb.kr/%ec%a7%80%ec%97%ad%ec%9c%84%ec%9b%90%ed%9a%8c/%ec%a7%80%ec%97%ad%ec%9c%84%ec%9b%90%ed%9a%8c-%ec%86%8c%ec%8b%9d/%ec%98%81%ec%a3%bc%e3%86%8d%ec%98%81%ec%96%91%e3%86%8d%eb%b4%89%ed%99%94/",
+    "type": "지역 소식"
+  },
+  {
+    "party": "minjoo",
+    "region": "경북",
+    "level": "local",
+    "name": "영천·청도 지역위원회",
+    "url": "http://theminjookb.kr/%ec%a7%80%ec%97%ad%ec%9c%84%ec%9b%90%ed%9a%8c/%ec%a7%80%ec%97%ad%ec%9c%84%ec%9b%90%ed%9a%8c-%ec%86%8c%ec%8b%9d/%ec%98%81%ec%b2%9c%c2%b7%ec%b2%ad%eb%8f%84/",
+    "type": "지역 소식"
+  },
+  {
+    "party": "minjoo",
+    "region": "경북",
+    "level": "local",
+    "name": "의성·청송·영덕·울진 지역위원회",
+    "url": "http://theminjookb.kr/%ec%a7%80%ec%97%ad%ec%9c%84%ec%9b%90%ed%9a%8c/%ec%a7%80%ec%97%ad%ec%9c%84%ec%9b%90%ed%9a%8c-%ec%86%8c%ec%8b%9d/%ec%9d%98%ec%84%b1%e3%86%8d%ec%b2%ad%ec%86%a1%e3%86%8d%ec%98%81%eb%8d%95%e3%86%8d%ec%9a%b8%ec%a7%84/",
+    "type": "지역 소식"
+  },
+  {
+    "party": "minjoo",
+    "region": "경북",
+    "level": "local",
+    "name": "포항 북 지역위원회",
+    "url": "http://theminjookb.kr/%ec%a7%80%ec%97%ad%ec%9c%84%ec%9b%90%ed%9a%8c/%ec%a7%80%ec%97%ad%ec%9c%84%ec%9b%90%ed%9a%8c-%ec%86%8c%ec%8b%9d/%ed%8f%ac%ed%95%ad-%eb%b6%81/",
+    "type": "지역 소식"
+  },
+  {
+    "party": "minjoo",
+    "region": "경북",
+    "level": "local",
+    "name": "포항 남·울릉군 지역위원회",
+    "url": "http://theminjookb.kr/%ec%a7%80%ec%97%ad%ec%9c%84%ec%9b%90%ed%9a%8c/%ec%a7%80%ec%97%ad%ec%9c%84%ec%9b%90%ed%9a%8c-%ec%86%8c%ec%8b%9d/%ed%8f%ac%ed%95%ad-%eb%82%a8%e3%86%8d%ec%9a%b8%eb%a6%89%ea%b5%b0/",
+    "type": "지역 소식"
+  },
+  {
+    "party": "minjoo",
+    "region": "전남",
+    "level": "local",
+    "name": "목포시 지역위원회",
+    "url": "https://jnminjoo.kr/committee/bord?site=basic&mn=1030&ca_idx=1",
+    "type": "지역 소식"
+  },
+  {
+    "party": "minjoo",
+    "region": "전남",
+    "level": "local",
+    "name": "여수 (갑) 지역위원회",
+    "url": "https://jnminjoo.kr/committee/bord?site=basic&mn=1030&ca_idx=3",
+    "type": "지역 소식"
+  },
+  {
+    "party": "minjoo",
+    "region": "전남",
+    "level": "local",
+    "name": "여수 (을) 지역위원회",
+    "url": "https://jnminjoo.kr/committee/bord?site=basic&mn=1030&ca_idx=4",
+    "type": "지역 소식"
+  },
+  {
+    "party": "minjoo",
+    "region": "전남",
+    "level": "local",
+    "name": "순천·광양·곡성·구례 (갑) 지역위원회",
+    "url": "https://jnminjoo.kr/committee/bord?site=basic&mn=1030&ca_idx=5",
+    "type": "지역 소식"
+  },
+  {
+    "party": "minjoo",
+    "region": "전남",
+    "level": "local",
+    "name": "순천·광양·곡성·구례 (을) 지역위원회",
+    "url": "https://jnminjoo.kr/committee/bord?site=basic&mn=1030&ca_idx=7",
+    "type": "지역 소식"
+  },
+  {
+    "party": "minjoo",
+    "region": "전남",
+    "level": "local",
+    "name": "나주·화순 지역위원회",
+    "url": "https://jnminjoo.kr/committee/bord?site=basic&mn=1030&ca_idx=6",
+    "type": "지역 소식"
+  },
+  {
+    "party": "minjoo",
+    "region": "전남",
+    "level": "local",
+    "name": "담양·함평·영광·장성 지역위원회",
+    "url": "https://jnminjoo.kr/committee/bord?site=basic&mn=1030&ca_idx=8",
+    "type": "지역 소식"
+  },
+  {
+    "party": "minjoo",
+    "region": "전남",
+    "level": "local",
+    "name": "고흥·보성·장흥·강진 지역위원회",
+    "url": "https://jnminjoo.kr/committee/bord?site=basic&mn=1030&ca_idx=9",
+    "type": "지역 소식"
+  },
+  {
+    "party": "minjoo",
+    "region": "전남",
+    "level": "local",
+    "name": "해남·완도·진도 지역위원회",
+    "url": "https://jnminjoo.kr/committee/bord?site=basic&mn=1030&ca_idx=10",
+    "type": "지역 소식"
+  },
+  {
+    "party": "minjoo",
+    "region": "전남",
+    "level": "local",
+    "name": "영암·무안·신안 지역위원회",
+    "url": "https://jnminjoo.kr/committee/bord?site=basic&mn=1030&ca_idx=11",
+    "type": "지역 소식"
+  },
+  {
+    "party": "minjoo",
+    "region": "대구",
+    "level": "local",
+    "name": "중,남구 지역위원회",
+    "url": "https://theminjoodaegu.co.kr/bbs/board.php?bo_table=todglocal1_&sca=%EC%A4%91%2C%EB%82%A8%EA%B5%AC",
+    "type": "지역 소식"
+  },
+  {
+    "party": "minjoo",
+    "region": "대구",
+    "level": "local",
+    "name": "동구갑 지역위원회",
+    "url": "https://theminjoodaegu.co.kr/bbs/board.php?bo_table=todglocal1_&sca=%EB%8F%99%EA%B5%AC%EA%B0%91",
+    "type": "지역 소식"
+  },
+  {
+    "party": "minjoo",
+    "region": "대구",
+    "level": "local",
+    "name": "동구을 지역위원회",
+    "url": "https://theminjoodaegu.co.kr/bbs/board.php?bo_table=todglocal1_&sca=%EB%8F%99%EA%B5%AC%EC%9D%84",
+    "type": "지역 소식"
+  },
+  {
+    "party": "minjoo",
+    "region": "대구",
+    "level": "local",
+    "name": "서구 지역위원회",
+    "url": "https://theminjoodaegu.co.kr/bbs/board.php?bo_table=todglocal1_&sca=%EC%84%9C%EA%B5%AC",
+    "type": "지역 소식"
+  },
+  {
+    "party": "minjoo",
+    "region": "대구",
+    "level": "local",
+    "name": "북구갑 지역위원회",
+    "url": "https://theminjoodaegu.co.kr/bbs/board.php?bo_table=todglocal1_&sca=%EB%B6%81%EA%B5%AC%EA%B0%91",
+    "type": "지역 소식"
+  },
+  {
+    "party": "minjoo",
+    "region": "대구",
+    "level": "local",
+    "name": "북구을 지역위원회",
+    "url": "https://theminjoodaegu.co.kr/bbs/board.php?bo_table=todglocal1_&sca=%EB%B6%81%EA%B5%AC%EC%9D%84",
+    "type": "지역 소식"
+  },
+  {
+    "party": "minjoo",
+    "region": "대구",
+    "level": "local",
+    "name": "수성갑 지역위원회",
+    "url": "https://theminjoodaegu.co.kr/bbs/board.php?bo_table=todglocal1_&sca=%EC%88%98%EC%84%B1%EA%B0%91",
+    "type": "지역 소식"
+  },
+  {
+    "party": "minjoo",
+    "region": "대구",
+    "level": "local",
+    "name": "수성을 지역위원회",
+    "url": "https://theminjoodaegu.co.kr/bbs/board.php?bo_table=todglocal1_&sca=%EC%88%98%EC%84%B1%EC%9D%84",
+    "type": "지역 소식"
+  },
+  {
+    "party": "minjoo",
+    "region": "대구",
+    "level": "local",
+    "name": "달서갑 지역위원회",
+    "url": "https://theminjoodaegu.co.kr/bbs/board.php?bo_table=todglocal1_&sca=%EB%8B%AC%EC%84%9C%EA%B0%91",
+    "type": "지역 소식"
+  },
+  {
+    "party": "minjoo",
+    "region": "대구",
+    "level": "local",
+    "name": "달서을 지역위원회",
+    "url": "https://theminjoodaegu.co.kr/bbs/board.php?bo_table=todglocal1_&sca=%EB%8B%AC%EC%84%9C%EC%9D%84",
+    "type": "지역 소식"
+  },
+  {
+    "party": "minjoo",
+    "region": "대구",
+    "level": "local",
+    "name": "달서병 지역위원회",
+    "url": "https://theminjoodaegu.co.kr/bbs/board.php?bo_table=todglocal1_&sca=%EB%8B%AC%EC%84%9C%EB%B3%91",
+    "type": "지역 소식"
+  },
+  {
+    "party": "minjoo",
+    "region": "대구",
+    "level": "local",
+    "name": "달성군 지역위원회",
+    "url": "https://theminjoodaegu.co.kr/bbs/board.php?bo_table=todglocal1_&sca=%EB%8B%AC%EC%84%B1%EA%B5%B0",
+    "type": "지역 소식"
+  },
+  {
+    "party": "minjoo",
+    "region": "경남",
+    "level": "local",
+    "name": "산청군/함양군/거창군/합천군 지역구 안내",
+    "url": "http://minjoogn.or.kr/sub04/sub01_01.php?map_no=0",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "경남",
+    "level": "local",
+    "name": "밀양시/의령군/함안군/창녕군 지역구 안내",
+    "url": "http://minjoogn.or.kr/sub04/sub01_01.php?map_no=1",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "경남",
+    "level": "local",
+    "name": "진주시 갑 지역구 안내",
+    "url": "http://minjoogn.or.kr/sub04/sub01_01.php?map_no=2",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "경남",
+    "level": "local",
+    "name": "진주시 을 지역구 안내",
+    "url": "http://minjoogn.or.kr/sub04/sub01_01.php?map_no=3",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "경남",
+    "level": "local",
+    "name": "사천시/남해군/하동군 지역구 안내",
+    "url": "http://minjoogn.or.kr/sub04/sub01_01.php?map_no=4",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "경남",
+    "level": "local",
+    "name": "통영시/고성군 지역구 안내",
+    "url": "http://minjoogn.or.kr/sub04/sub01_01.php?map_no=5",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "경남",
+    "level": "local",
+    "name": "거제시 지역구 안내",
+    "url": "http://minjoogn.or.kr/sub04/sub01_01.php?map_no=6",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "경남",
+    "level": "local",
+    "name": "창원시 마산합포구 지역구 안내",
+    "url": "http://minjoogn.or.kr/sub04/sub01_01.php?map_no=7",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "경남",
+    "level": "local",
+    "name": "창원시 마산회원구 지역구 안내",
+    "url": "http://minjoogn.or.kr/sub04/sub01_01.php?map_no=8",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "경남",
+    "level": "local",
+    "name": "창원시 의창구 지역구 안내",
+    "url": "http://minjoogn.or.kr/sub04/sub01_01.php?map_no=9",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "경남",
+    "level": "local",
+    "name": "창원시 성산구 지역구 안내",
+    "url": "http://minjoogn.or.kr/sub04/sub01_01.php?map_no=10",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "경남",
+    "level": "local",
+    "name": "창원시 진해구 지역구 안내",
+    "url": "http://minjoogn.or.kr/sub04/sub01_01.php?map_no=11",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "경남",
+    "level": "local",
+    "name": "김해시 갑 지역구 안내",
+    "url": "http://minjoogn.or.kr/sub04/sub01_01.php?map_no=12",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "경남",
+    "level": "local",
+    "name": "김해시 을 지역구 안내",
+    "url": "http://minjoogn.or.kr/sub04/sub01_01.php?map_no=13",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "경남",
+    "level": "local",
+    "name": "양산시 갑 지역구 안내",
+    "url": "http://minjoogn.or.kr/sub04/sub01_01.php?map_no=14",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "경남",
+    "level": "local",
+    "name": "양산시 을 지역구 안내",
+    "url": "http://minjoogn.or.kr/sub04/sub01_01.php?map_no=15",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "대전",
+    "level": "local",
+    "name": "중구 지역위원회",
+    "url": "https://daejeon.theminjoo.kr/party/sub/news/view.php?brd=107&post=1393&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "대전",
+    "level": "local",
+    "name": "유성구갑 지역위원회",
+    "url": "https://daejeon.theminjoo.kr/party/sub/news/notice.php",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "대전",
+    "level": "local",
+    "name": "서구갑 지역위원회",
+    "url": "https://daejeon.theminjoo.kr/party/sub/news/view.php?brd=107&post=1390&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "대전",
+    "level": "local",
+    "name": "서구을 지역위원회",
+    "url": "https://daejeon.theminjoo.kr/party/sub/news/view.php?brd=107&post=1389&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "대전",
+    "level": "local",
+    "name": "대덕구 지역위원회",
+    "url": "https://daejeon.theminjoo.kr/party/sub/news/view.php?brd=107&post=1388&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "대전",
+    "level": "local",
+    "name": "유성구을 지역위원회",
+    "url": "https://daejeon.theminjoo.kr/party/sub/news/view.php?brd=107&post=1387&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "대전",
+    "level": "local",
+    "name": "동구 지역위원회",
+    "url": "https://daejeon.theminjoo.kr/party/sub/news/view.php?brd=107&post=1386&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "부산",
+    "level": "local",
+    "name": "금정구 지역위원회",
+    "url": "https://busan.theminjoo.kr/party/sub/news/view.php?brd=117&post=4072&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "부산",
+    "level": "local",
+    "name": "사상구 지역위원회",
+    "url": "https://busan.theminjoo.kr/party/sub/news/view.php?brd=117&post=4069&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "부산",
+    "level": "local",
+    "name": "사하구갑 지역위원회",
+    "url": "https://busan.theminjoo.kr/party/sub/news/view.php?brd=117&post=4067&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "부산",
+    "level": "local",
+    "name": "해운대구갑 지역위원회",
+    "url": "https://busan.theminjoo.kr/party/sub/news/view.php?brd=117&post=4066&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "부산",
+    "level": "local",
+    "name": "부산진구갑 지역위원회",
+    "url": "https://busan.theminjoo.kr/party/sub/news/view.php?brd=117&post=4065&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "부산",
+    "level": "local",
+    "name": "수영구 지역위원회",
+    "url": "https://busan.theminjoo.kr/party/sub/news/view.php?brd=117&post=4064&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "부산",
+    "level": "local",
+    "name": "중구영도구 지역위원회",
+    "url": "https://busan.theminjoo.kr/party/sub/news/view.php?brd=117&post=4062&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "부산",
+    "level": "local",
+    "name": "강서구 지역위원회",
+    "url": "https://busan.theminjoo.kr/party/sub/news/view.php?brd=117&post=4060&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "부산",
+    "level": "local",
+    "name": "서동구 지역위원회",
+    "url": "https://busan.theminjoo.kr/party/sub/news/view.php?brd=117&post=4058&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "부산",
+    "level": "local",
+    "name": "동래구 지역위원회",
+    "url": "https://busan.theminjoo.kr/party/sub/news/view.php?brd=117&post=4056&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "부산",
+    "level": "local",
+    "name": "부산진구을 지역위원회",
+    "url": "https://busan.theminjoo.kr/party/sub/news/view.php?brd=117&post=4055&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "부산",
+    "level": "local",
+    "name": "북구을 지역위원회",
+    "url": "https://busan.theminjoo.kr/party/sub/news/view.php?brd=117&post=4054&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "부산",
+    "level": "local",
+    "name": "북구갑 지역위원회",
+    "url": "https://busan.theminjoo.kr/party/sub/news/view.php?brd=117&post=4053&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "충북",
+    "level": "local",
+    "name": "증평군진천군음성군 지역위원회",
+    "url": "https://chungbuk.theminjoo.kr/party/sub/news/view.php?brd=109&post=2870&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "충북",
+    "level": "local",
+    "name": "제천시단양군 지역위원회",
+    "url": "https://chungbuk.theminjoo.kr/party/sub/news/view.php?brd=109&post=2868&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "충북",
+    "level": "local",
+    "name": "충주시 지역위원회",
+    "url": "https://chungbuk.theminjoo.kr/party/sub/news/view.php?brd=109&post=2867&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "충북",
+    "level": "local",
+    "name": "청주시청원구 지역위원회",
+    "url": "https://chungbuk.theminjoo.kr/party/sub/news/view.php?brd=109&post=2866&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "충북",
+    "level": "local",
+    "name": "청주시흥덕구 지역위원회",
+    "url": "https://chungbuk.theminjoo.kr/party/sub/news/view.php?brd=109&post=2865&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "충북",
+    "level": "local",
+    "name": "청주시서원구 지역위원회",
+    "url": "https://chungbuk.theminjoo.kr/party/sub/news/view.php?brd=109&post=2864&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "충북",
+    "level": "local",
+    "name": "청주시상당구 지역위원회",
+    "url": "https://chungbuk.theminjoo.kr/party/sub/news/view.php?brd=109&post=2863&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "울산",
+    "level": "local",
+    "name": "울주군 지역위원회",
+    "url": "https://ulsan.theminjoo.kr/party/sub/news/view.php?brd=114&post=2402&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "울산",
+    "level": "local",
+    "name": "동구 지역위원회",
+    "url": "https://ulsan.theminjoo.kr/party/sub/news/view.php?brd=114&post=2400&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "울산",
+    "level": "local",
+    "name": "남구갑 지역위원회",
+    "url": "https://ulsan.theminjoo.kr/party/sub/news/view.php?brd=114&post=2398&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "울산",
+    "level": "local",
+    "name": "중구 지역위원회",
+    "url": "https://ulsan.theminjoo.kr/party/sub/news/view.php?brd=114&post=2397&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "충남",
+    "level": "local",
+    "name": "논산시계룡시금산군 지역위원회",
+    "url": "https://chungnam.theminjoo.kr/party/sub/news/view.php?brd=108&post=1140&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "충남",
+    "level": "local",
+    "name": "서산시태안군 지역위원회",
+    "url": "https://chungnam.theminjoo.kr/party/sub/news/view.php?brd=108&post=1139&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "충남",
+    "level": "local",
+    "name": "보령시서천군 지역위원회",
+    "url": "https://chungnam.theminjoo.kr/party/sub/news/view.php?brd=108&post=1138&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "충남",
+    "level": "local",
+    "name": "공주시부여군청양군 지역위원회",
+    "url": "https://chungnam.theminjoo.kr/party/sub/news/view.php?brd=108&post=1137&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "충남",
+    "level": "local",
+    "name": "아산시갑 지역위원회",
+    "url": "https://chungnam.theminjoo.kr/party/sub/news/view.php?brd=108&post=1136&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "충남",
+    "level": "local",
+    "name": "천안시병 지역위원회",
+    "url": "https://chungnam.theminjoo.kr/party/sub/news/view.php?brd=108&post=1135&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "충남",
+    "level": "local",
+    "name": "홍성군예산군 지역위원회",
+    "url": "https://chungnam.theminjoo.kr/party/sub/news/view.php?brd=108&post=1134&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "충남",
+    "level": "local",
+    "name": "아산시을 지역위원회",
+    "url": "https://chungnam.theminjoo.kr/party/sub/news/view.php?brd=108&post=1133&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "충남",
+    "level": "local",
+    "name": "천안시을 지역위원회",
+    "url": "https://chungnam.theminjoo.kr/party/sub/news/view.php?brd=108&post=1132&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "충남",
+    "level": "local",
+    "name": "천안시갑 지역위원회",
+    "url": "https://chungnam.theminjoo.kr/party/sub/news/view.php?brd=108&post=1131&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "충남",
+    "level": "local",
+    "name": "당진시 지역위원회",
+    "url": "https://chungnam.theminjoo.kr/party/sub/news/view.php?brd=108&post=1130&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "전북",
+    "level": "local",
+    "name": "군산시김제시부안군갑 지역위원회",
+    "url": "https://jeonbuk.theminjoo.kr/party/sub/news/view.php?brd=112&post=2228&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "전북",
+    "level": "local",
+    "name": "군산시김제시부안군을 지역위원회",
+    "url": "https://jeonbuk.theminjoo.kr/party/sub/news/view.php?brd=112&post=2227&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "전북",
+    "level": "local",
+    "name": "전주시병 지역위원회",
+    "url": "https://jeonbuk.theminjoo.kr/party/sub/news/view.php?brd=112&post=2226&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "전북",
+    "level": "local",
+    "name": "익산시갑 지역위원회",
+    "url": "https://jeonbuk.theminjoo.kr/party/sub/news/view.php?brd=112&post=2225&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "전북",
+    "level": "local",
+    "name": "남원시장수군임실군순창군 지역위원회",
+    "url": "https://jeonbuk.theminjoo.kr/party/sub/news/view.php?brd=112&post=2224&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "전북",
+    "level": "local",
+    "name": "익산시을 지역위원회",
+    "url": "https://jeonbuk.theminjoo.kr/party/sub/news/view.php?brd=112&post=2223&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "전북",
+    "level": "local",
+    "name": "정읍시고창군 지역위원회",
+    "url": "https://jeonbuk.theminjoo.kr/party/sub/news/view.php?brd=112&post=2222&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "전북",
+    "level": "local",
+    "name": "전주시을 지역위원회",
+    "url": "https://jeonbuk.theminjoo.kr/party/sub/news/view.php?brd=112&post=2221&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "전북",
+    "level": "local",
+    "name": "전주시갑 지역위원회",
+    "url": "https://jeonbuk.theminjoo.kr/party/sub/news/view.php?brd=112&post=2220&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "minjoo",
+    "region": "전북",
+    "level": "local",
+    "name": "완주군진안군무주군 지역위원회",
+    "url": "https://jeonbuk.theminjoo.kr/party/sub/news/view.php?brd=112&post=2218&board_id=notice",
+    "type": "공식 안내"
+  },
+  {
+    "party": "ppp",
+    "region": "전북",
+    "level": "local",
+    "name": "전북 당원협의회 위원장 현황",
+    "url": "https://cafe.naver.com/f-e/cafes/30493657/menus/4?viewType=L",
+    "type": "조직 명부"
+  }
+]

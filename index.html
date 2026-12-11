@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light"><title>정당 논평 비교</title>
+<link rel="stylesheet" href="./style.css"><script src="./organizations.js" defer></script><script src="./app.js" defer></script>
+</head><body>
+<a class="skip" href="#panel">본문으로 이동</a>
+<header class="mast"><div class="mast-inner">
+  <div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i></span><h1>정당 논평 비교</h1></div>
+  <div class="live"><span id="signal"></span><span id="live-label">저장된 자료 여는 중</span>
+    <button id="refresh" class="refresh" disabled>업데이트</button></div>
+</div></header>
+<div class="sheet">
+  <div class="tools">
+    <nav aria-label="보기 방식"><button class="nav-on" data-tab="compare">이슈별 비교</button><button data-tab="feed">최신 발표</button><button data-tab="org">정당 조직</button><button data-tab="sources">수집 현황</button></nav>
+    <form role="search" id="search-form"><label class="sr" for="query">제목·발언자·원문 발췌 검색</label><span class="magnify" aria-hidden="true"></span><input type="search" id="query" placeholder="이슈·인물·법안 검색" autocomplete="off"><button type="submit">검색</button></form>
+  </div>
+  <div id="message" role="status" aria-live="polite"></div>
+  <main id="panel" tabindex="-1"><p class="initial">저장된 발표를 불러오고 있습니다.</p></main>
+</div></body></html>

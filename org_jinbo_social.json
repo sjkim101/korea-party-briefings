@@ -1,0 +1,1370 @@
+[
+  {
+    "party": "jinbo",
+    "region": "",
+    "level": "central",
+    "name": "진보당 중앙당",
+    "url": "https://jinboparty.com/main",
+    "type": "홈페이지"
+  },
+  {
+    "party": "jinbo",
+    "region": "",
+    "level": "central",
+    "name": "전국 시도당 연락처",
+    "url": "https://jinboparty.com/pages/?p=300",
+    "type": "조직 명부"
+  },
+  {
+    "party": "social",
+    "region": "",
+    "level": "central",
+    "name": "사회민주당 중앙당",
+    "url": "https://www.samindang.kr/",
+    "type": "홈페이지"
+  },
+  {
+    "party": "social",
+    "region": "",
+    "level": "central",
+    "name": "전국 지역게시판",
+    "url": "https://www.samindang.kr/communication/local",
+    "type": "지역 소식"
+  },
+  {
+    "party": "jinbo",
+    "region": "서울",
+    "level": "regional",
+    "name": "서울시당",
+    "url": "https://jinboparty.com/pages/?p=288&b=B_1_103&cate=%EC%84%9C%EC%9A%B8",
+    "type": "지역 소식"
+  },
+  {
+    "party": "jinbo",
+    "region": "경기",
+    "level": "regional",
+    "name": "경기도당",
+    "url": "https://jinboparty.com/pages/?p=288&b=B_1_103&cate=%EA%B2%BD%EA%B8%B0",
+    "type": "지역 소식"
+  },
+  {
+    "party": "jinbo",
+    "region": "인천",
+    "level": "regional",
+    "name": "인천시당",
+    "url": "https://jinboparty.com/pages/?p=288&b=B_1_103&cate=%EC%9D%B8%EC%B2%9C",
+    "type": "지역 소식"
+  },
+  {
+    "party": "jinbo",
+    "region": "강원",
+    "level": "regional",
+    "name": "강원도당",
+    "url": "https://jinboparty.com/pages/?p=288&b=B_1_103&cate=%EA%B0%95%EC%9B%90",
+    "type": "지역 소식"
+  },
+  {
+    "party": "jinbo",
+    "region": "충북",
+    "level": "regional",
+    "name": "충북도당",
+    "url": "https://jinboparty.com/pages/?p=288&b=B_1_103&cate=%EC%B6%A9%EB%B6%81",
+    "type": "지역 소식"
+  },
+  {
+    "party": "jinbo",
+    "region": "충남",
+    "level": "regional",
+    "name": "충남도당",
+    "url": "https://jinboparty.com/pages/?p=288&b=B_1_103&cate=%EC%B6%A9%EB%82%A8",
+    "type": "지역 소식"
+  },
+  {
+    "party": "jinbo",
+    "region": "전북",
+    "level": "regional",
+    "name": "전북도당",
+    "url": "https://jinboparty.com/pages/?p=288&b=B_1_103&cate=%EC%A0%84%EB%B6%81",
+    "type": "지역 소식"
+  },
+  {
+    "party": "jinbo",
+    "region": "전남",
+    "level": "regional",
+    "name": "전남광주통합특별시당",
+    "url": "https://jinboparty.com/pages/?p=288&b=B_1_103&cate=%EC%A0%84%EB%82%A8%EA%B4%91%EC%A3%BC",
+    "type": "지역 소식"
+  },
+  {
+    "party": "jinbo",
+    "region": "광주",
+    "level": "regional",
+    "name": "전남광주통합특별시당",
+    "url": "https://jinboparty.com/pages/?p=288&b=B_1_103&cate=%EC%A0%84%EB%82%A8%EA%B4%91%EC%A3%BC",
+    "type": "지역 소식"
+  },
+  {
+    "party": "jinbo",
+    "region": "경북",
+    "level": "regional",
+    "name": "경북도당",
+    "url": "https://jinboparty.com/pages/?p=288&b=B_1_103&cate=%EA%B2%BD%EB%B6%81",
+    "type": "지역 소식"
+  },
+  {
+    "party": "jinbo",
+    "region": "경남",
+    "level": "regional",
+    "name": "경남도당",
+    "url": "https://jinboparty.com/pages/?p=288&b=B_1_103&cate=%EA%B2%BD%EB%82%A8",
+    "type": "지역 소식"
+  },
+  {
+    "party": "jinbo",
+    "region": "대구",
+    "level": "regional",
+    "name": "대구시당",
+    "url": "https://jinboparty.com/pages/?p=288&b=B_1_103&cate=%EB%8C%80%EA%B5%AC",
+    "type": "지역 소식"
+  },
+  {
+    "party": "jinbo",
+    "region": "부산",
+    "level": "regional",
+    "name": "부산시당",
+    "url": "https://jinboparty.com/pages/?p=288&b=B_1_103&cate=%EB%B6%80%EC%82%B0",
+    "type": "지역 소식"
+  },
+  {
+    "party": "jinbo",
+    "region": "대전",
+    "level": "regional",
+    "name": "대전시당",
+    "url": "https://jinboparty.com/pages/?p=288&b=B_1_103&cate=%EB%8C%80%EC%A0%84",
+    "type": "지역 소식"
+  },
+  {
+    "party": "jinbo",
+    "region": "울산",
+    "level": "regional",
+    "name": "울산시당",
+    "url": "https://jinboparty.com/pages/?p=288&b=B_1_103&cate=%EC%9A%B8%EC%82%B0",
+    "type": "지역 소식"
+  },
+  {
+    "party": "jinbo",
+    "region": "제주",
+    "level": "regional",
+    "name": "제주도당",
+    "url": "https://jinboparty.com/pages/?p=288&b=B_1_103&cate=%EC%A0%9C%EC%A3%BC",
+    "type": "지역 소식"
+  },
+  {
+    "party": "social",
+    "region": "경기",
+    "level": "regional",
+    "name": "경기도당",
+    "url": "https://www.samindang.kr/introduction/people",
+    "type": "조직 명부"
+  },
+  {
+    "party": "social",
+    "region": "서울",
+    "level": "regional",
+    "name": "서울시당",
+    "url": "https://www.samindang.kr/introduction/people",
+    "type": "조직 명부"
+  },
+  {
+    "party": "social",
+    "region": "인천",
+    "level": "regional",
+    "name": "인천시당",
+    "url": "https://www.samindang.kr/introduction/people",
+    "type": "조직 명부"
+  },
+  {
+    "party": "social",
+    "region": "부산",
+    "level": "regional",
+    "name": "부산시당",
+    "url": "https://www.samindang.kr/introduction/people",
+    "type": "조직 명부"
+  },
+  {
+    "party": "social",
+    "region": "전북",
+    "level": "regional",
+    "name": "전북도당",
+    "url": "https://www.samindang.kr/introduction/people",
+    "type": "조직 명부"
+  },
+  {
+    "party": "social",
+    "region": "대전",
+    "level": "regional",
+    "name": "대전 지역 활동 문의 (중앙당 FAQ)",
+    "url": "https://www.samindang.kr/communication/faq",
+    "type": "공식 안내"
+  },
+  {
+    "party": "social",
+    "region": "서울",
+    "level": "local",
+    "name": "관악동작 지역위원회",
+    "url": "https://www.samindang.kr/news/notice/483",
+    "type": "공식 안내"
+  },
+  {
+    "party": "social",
+    "region": "서울",
+    "level": "local",
+    "name": "마포서대문 지역위원회",
+    "url": "https://www.samindang.kr/news/notice/483",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "서울",
+    "level": "local",
+    "name": "강동구송파구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17551&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "서울",
+    "level": "local",
+    "name": "강서구양천구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17551&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "서울",
+    "level": "local",
+    "name": "관악구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17551&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "서울",
+    "level": "local",
+    "name": "광진구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17551&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "서울",
+    "level": "local",
+    "name": "구로구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17551&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "서울",
+    "level": "local",
+    "name": "노원구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17551&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "서울",
+    "level": "local",
+    "name": "도봉구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17551&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "서울",
+    "level": "local",
+    "name": "동작구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17551&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "서울",
+    "level": "local",
+    "name": "마포구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17551&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "서울",
+    "level": "local",
+    "name": "서대문구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17551&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "서울",
+    "level": "local",
+    "name": "성동구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17551&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "서울",
+    "level": "local",
+    "name": "영등포구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17878&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "서울",
+    "level": "local",
+    "name": "은평구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17551&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "서울",
+    "level": "local",
+    "name": "종로구중구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17551&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "서울",
+    "level": "local",
+    "name": "중랑구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17551&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경기",
+    "level": "local",
+    "name": "수원시 권선구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17557&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경기",
+    "level": "local",
+    "name": "수원시 영통구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17557&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경기",
+    "level": "local",
+    "name": "안성시 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17557&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경기",
+    "level": "local",
+    "name": "오산시 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17557&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경기",
+    "level": "local",
+    "name": "평택시 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17557&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경기",
+    "level": "local",
+    "name": "화성시 갑·병 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17557&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경기",
+    "level": "local",
+    "name": "화성 동탄 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17557&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경기",
+    "level": "local",
+    "name": "성남시 수정구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17557&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경기",
+    "level": "local",
+    "name": "성남시 중원구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17557&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경기",
+    "level": "local",
+    "name": "성남시 분당구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17557&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경기",
+    "level": "local",
+    "name": "광주시 갑 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17557&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경기",
+    "level": "local",
+    "name": "광주시 을 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17557&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경기",
+    "level": "local",
+    "name": "용인시 기흥·수지구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17557&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경기",
+    "level": "local",
+    "name": "용인시 처인구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17557&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경기",
+    "level": "local",
+    "name": "이천·여주시 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17557&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경기",
+    "level": "local",
+    "name": "하남시 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17557&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경기",
+    "level": "local",
+    "name": "고양덕양 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17557&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경기",
+    "level": "local",
+    "name": "고양일산 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17557&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경기",
+    "level": "local",
+    "name": "구리시 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17557&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경기",
+    "level": "local",
+    "name": "양주·동두천·연천 갑 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17557&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경기",
+    "level": "local",
+    "name": "양주·동두천·연천 을 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17557&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경기",
+    "level": "local",
+    "name": "의정부시 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17557&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경기",
+    "level": "local",
+    "name": "파주시 갑 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17557&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경기",
+    "level": "local",
+    "name": "파주시 을 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17557&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경기",
+    "level": "local",
+    "name": "포천·가평 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17557&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경기",
+    "level": "local",
+    "name": "광명시 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17557&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경기",
+    "level": "local",
+    "name": "군포·의왕·과천시 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17557&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경기",
+    "level": "local",
+    "name": "김포시 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17557&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경기",
+    "level": "local",
+    "name": "부천시 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17557&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경기",
+    "level": "local",
+    "name": "시흥시 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17557&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경기",
+    "level": "local",
+    "name": "안산시 상록구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17557&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경기",
+    "level": "local",
+    "name": "안산시 단원구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17557&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경기",
+    "level": "local",
+    "name": "안양시 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17557&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경기",
+    "level": "local",
+    "name": "남양주시갑 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=18423&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경기",
+    "level": "local",
+    "name": "남양주시을·병 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=18423&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "광주",
+    "level": "local",
+    "name": "동구남구갑 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17554&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "광주",
+    "level": "local",
+    "name": "동구남구을 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17554&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "광주",
+    "level": "local",
+    "name": "서구갑 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17554&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "광주",
+    "level": "local",
+    "name": "서구을 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17554&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "광주",
+    "level": "local",
+    "name": "북구갑 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17554&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "광주",
+    "level": "local",
+    "name": "북구을 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17554&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "광주",
+    "level": "local",
+    "name": "광산구갑 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17554&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "광주",
+    "level": "local",
+    "name": "광산구을 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17554&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "전남",
+    "level": "local",
+    "name": "강진군 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17554&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "전남",
+    "level": "local",
+    "name": "광양시 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17554&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "전남",
+    "level": "local",
+    "name": "나주시 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17554&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "전남",
+    "level": "local",
+    "name": "목포시 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17554&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "전남",
+    "level": "local",
+    "name": "보성군 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17554&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "전남",
+    "level": "local",
+    "name": "순천시 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17554&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "전남",
+    "level": "local",
+    "name": "신안군 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17554&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "전남",
+    "level": "local",
+    "name": "여수시 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17554&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "전남",
+    "level": "local",
+    "name": "영광군 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17554&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "전남",
+    "level": "local",
+    "name": "영암군 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17554&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "전남",
+    "level": "local",
+    "name": "장흥군 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17554&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "전남",
+    "level": "local",
+    "name": "진도군 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17554&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "전남",
+    "level": "local",
+    "name": "해남군 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17554&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "전남",
+    "level": "local",
+    "name": "화순군 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17554&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "충북",
+    "level": "local",
+    "name": "청주 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17543&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "충북",
+    "level": "local",
+    "name": "충주 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17543&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "충북",
+    "level": "local",
+    "name": "영동 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17543&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "충북",
+    "level": "local",
+    "name": "제천단양 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17543&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "충북",
+    "level": "local",
+    "name": "진천 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17543&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경남",
+    "level": "local",
+    "name": "거제 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=18283&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "울산",
+    "level": "local",
+    "name": "남구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17555&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "울산",
+    "level": "local",
+    "name": "동구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17555&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "울산",
+    "level": "local",
+    "name": "북구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17555&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "울산",
+    "level": "local",
+    "name": "울주군 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17555&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "울산",
+    "level": "local",
+    "name": "중구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17555&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "대구",
+    "level": "local",
+    "name": "달서 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17545&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "대구",
+    "level": "local",
+    "name": "동구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17545&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "대구",
+    "level": "local",
+    "name": "북구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17545&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "대구",
+    "level": "local",
+    "name": "수성구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17545&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "충남",
+    "level": "local",
+    "name": "공주시위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17548&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "충남",
+    "level": "local",
+    "name": "당진시위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17548&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "충남",
+    "level": "local",
+    "name": "부여군위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17548&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "충남",
+    "level": "local",
+    "name": "서산태안위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17548&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "충남",
+    "level": "local",
+    "name": "아산시위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17548&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "충남",
+    "level": "local",
+    "name": "예산홍성군위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17548&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "충남",
+    "level": "local",
+    "name": "천안시위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17548&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "세종",
+    "level": "local",
+    "name": "세종시위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17548&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "충남",
+    "level": "local",
+    "name": "서천군위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=18168&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경남",
+    "level": "local",
+    "name": "김해시 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17553&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경남",
+    "level": "local",
+    "name": "밀양시 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17553&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경남",
+    "level": "local",
+    "name": "사천시 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17553&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경남",
+    "level": "local",
+    "name": "양산시 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17553&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경남",
+    "level": "local",
+    "name": "진주시 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17553&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경남",
+    "level": "local",
+    "name": "창녕군 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17553&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경남",
+    "level": "local",
+    "name": "창원시마산 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17553&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경남",
+    "level": "local",
+    "name": "창원시성산구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17553&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경남",
+    "level": "local",
+    "name": "창원시의창구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17553&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경남",
+    "level": "local",
+    "name": "창원시진해구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17553&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경남",
+    "level": "local",
+    "name": "합천군 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17553&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "인천",
+    "level": "local",
+    "name": "남동구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17552&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "전북",
+    "level": "local",
+    "name": "전주시 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17549&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "전북",
+    "level": "local",
+    "name": "익산시 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17549&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "전북",
+    "level": "local",
+    "name": "순창군 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17549&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "전북",
+    "level": "local",
+    "name": "완주군 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17549&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "전북",
+    "level": "local",
+    "name": "고창군 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17549&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "전북",
+    "level": "local",
+    "name": "김제-부안 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17549&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "전북",
+    "level": "local",
+    "name": "군산시 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17549&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "강원",
+    "level": "local",
+    "name": "영월정선 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17547&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "강원",
+    "level": "local",
+    "name": "강릉 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17547&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "강원",
+    "level": "local",
+    "name": "원주 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17547&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "강원",
+    "level": "local",
+    "name": "춘천 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17547&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "강원",
+    "level": "local",
+    "name": "홍천 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17547&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "대전",
+    "level": "local",
+    "name": "동구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17542&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "대전",
+    "level": "local",
+    "name": "대덕구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17542&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "대전",
+    "level": "local",
+    "name": "서구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17542&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "대전",
+    "level": "local",
+    "name": "유성구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17542&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "대전",
+    "level": "local",
+    "name": "중구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17542&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "부산",
+    "level": "local",
+    "name": "금정구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17550&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "부산",
+    "level": "local",
+    "name": "기장군 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17550&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "부산",
+    "level": "local",
+    "name": "남구수영구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17550&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "부산",
+    "level": "local",
+    "name": "동래구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17550&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "부산",
+    "level": "local",
+    "name": "부산진구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17550&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "부산",
+    "level": "local",
+    "name": "북구사상구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17550&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "부산",
+    "level": "local",
+    "name": "사하구강서구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17550&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "부산",
+    "level": "local",
+    "name": "서구동구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17550&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "부산",
+    "level": "local",
+    "name": "연제구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17550&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "부산",
+    "level": "local",
+    "name": "중구영도구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17550&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "부산",
+    "level": "local",
+    "name": "해운대구 지역위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17550&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경북",
+    "level": "local",
+    "name": "경산시위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17541&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경북",
+    "level": "local",
+    "name": "경주시위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17541&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경북",
+    "level": "local",
+    "name": "포항시위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17541&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "경북",
+    "level": "local",
+    "name": "의성군위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17541&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "제주",
+    "level": "local",
+    "name": "제주시갑위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17544&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "제주",
+    "level": "local",
+    "name": "제주시을위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17544&m=read&p=288",
+    "type": "공식 안내"
+  },
+  {
+    "party": "jinbo",
+    "region": "제주",
+    "level": "local",
+    "name": "서귀포시위원회",
+    "url": "https://jinboparty.com/pages/?b=B_1_103&bn=17544&m=read&p=288",
+    "type": "공식 안내"
+  }
+]
