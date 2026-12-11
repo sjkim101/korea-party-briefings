@@ -4,6 +4,7 @@ import re
 from datetime import date
 from urllib.parse import urljoin
 
+import requests
 from bs4 import BeautifulSoup
 
 
@@ -61,11 +62,12 @@ def _get_html(get, url, **kwargs):
 
 def _rebuild(get, page):
     # This POST is the board's public, read-only list request.
-    response = get(
-        "https://api.rebuildingkoreaparty.kr/api/board/list",
-        method="POST",
-        json={"page": page, "categoryId": 7, "recordSize": 30, "pageSize": 5, "order": "recent"},
-    )
+    url = "https://api.rebuildingkoreaparty.kr/api/board/list"
+    query = {"page": page, "categoryId": 7, "recordSize": 30, "pageSize": 5, "order": "recent"}
+    try:
+        response = get(url, method="POST", json=query, timeout=(8, 20))
+    except (requests.Timeout, requests.ConnectionError):
+        response = get(url, method="POST", json=query, timeout=(8, 30))
     response.raise_for_status()
     payload = response.json()
     if not payload.get("success"):
