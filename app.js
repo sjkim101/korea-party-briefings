@@ -131,7 +131,6 @@ function compare() {
       label.append(check,document.createTextNode(s.name));controls.append(label);
     }
     options.append(controls);detail.append(options);
-    if(chosen && !terms)detail.append(issueReading.attach(chosen,rows,directory,hiddenParties));
     const helper=el('p','meta','표시할 정당을 하나 이상 선택하세요.');helper.id='choose-party';helper.hidden=[...represented].some(p=>!hiddenParties.has(p));detail.append(helper);
     const cards=el('div','cards');cards.id='comparison';
     for(const s of directory) if(represented.has(s.id)){
@@ -140,6 +139,7 @@ function compare() {
     detail.append(cards);
     const missing=directory.filter(s=>!represented.has(s.id)).map(s=>s.name);
     if(missing.length) detail.append(el('p','subnote','이 묶음에서 관련 글을 찾지 못한 정당: '+missing.join(', ')));
+    if(chosen && !terms)detail.append(issueReading.attach(chosen,rows,directory,hiddenParties));
   } else {
     const hint=terms ? (isPublic?'발표 제목에 쓰인 인물명·법안명이나 발언자로 다시 찾아보세요.':'제목이나 발췌문에 쓰인 인물명·법안명으로 다시 찾아보세요.') : '최근 발표는 최신 발표에서 확인할 수 있습니다.';
     const no=empty(terms?'일치하는 발표가 없습니다.':'아직 비교할 이슈가 없습니다.',hint);
