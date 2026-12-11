@@ -91,7 +91,7 @@ def collect_source(key):
 
 
 def public_groups(records, previous):
-    """Retain prior memberships when an unchanged title lost its temporary excerpt."""
+    """Keep known memberships for unchanged posts when only part of a group was re-read."""
     by_url = {r["url"]: r for r in records}
     earlier = {r["url"]: r for r in previous.get("items", [])}
     groups = defaultdict(set)
@@ -103,7 +103,7 @@ def public_groups(records, previous):
         for url in group["urls"]:
             row = by_url.get(url)
             old = earlier.get(url)
-            if (url not in assigned and row and old and not row.get("excerpt")
+            if (url not in assigned and row and old
                     and (row["party"], row["title"], row["date"]) == (old["party"], old["title"], old["date"])):
                 groups[group["label"]].add(url)
                 assigned.add(url)

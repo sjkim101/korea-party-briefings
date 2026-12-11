@@ -111,9 +111,9 @@ def _basic(get, page):
     url = SOURCES["basic"]["url"]
     soup = _get_html(get, url if page == 1 else f"{url}?page={page}")
     items = []
-    for row in soup.select("tr:has(.bo_tit a)"):
+    for link in soup.select("tr .bo_tit a[href]"):
+        row = link.find_parent("tr")
         kind = _text(row.select_one(".bo_cate_link"))
-        link = row.select_one(".bo_tit a")
         speaker, title = _speaker(_text(link))
         items.append({
             "title": title,
