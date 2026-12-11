@@ -88,7 +88,7 @@ def saved_cues(value):
         if not isinstance(item, dict):
             continue
         kind, anchor = item.get("kind"), item.get("anchor")
-        if kind in CUE_PATTERNS and isinstance(anchor, str) and len(anchor) <= 100:
+        if isinstance(kind, str) and kind in CUE_PATTERNS and isinstance(anchor, str) and len(anchor) <= 100:
             if item in extract_cues(anchor):
                 found.setdefault(kind, item)
     return list(found.values())

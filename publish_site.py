@@ -98,9 +98,17 @@ def public_groups(records, previous):
     earlier = {r["url"]: r for r in previous.get("items", [])}
     groups = defaultdict(set)
     assigned = set()
+    reviewed = json.loads((ROOT / "analysis_cases.json").read_text(encoding="utf-8"))
+    for case in reviewed["cases"]:
+        for source in case["rows"]:
+            row = by_url.get(source["url"])
+            if row and row["party"] == source["party"] and row["date"] == source["date"]:
+                groups[case["label"]].add(row["url"])
+                assigned.add(row["url"])
     for group in issues.build_issues(records):
-        groups[group["label"]].update(group["urls"])
-        assigned.update(group["urls"])
+        fresh = set(group["urls"]) - assigned
+        groups[group["label"]].update(fresh)
+        assigned.update(fresh)
     for group in previous.get("issues", []):
         for url in group["urls"]:
             row = by_url.get(url)
@@ -186,8 +194,7 @@ def saved_feed(previous):
             for key in server.ORDER
         ],
         "items": items,
-        "issues": [{k: group[k] for k in ("id", "label", "urls", "parties", "latest")}
-                   for group in previous["issues"]],
+        "issues": public_groups(items, previous),
     }
 
 
