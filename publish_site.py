@@ -12,14 +12,16 @@ import time
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+from urllib.parse import urlsplit
 
 import requests
 from bs4 import BeautifulSoup
 
+from analysis_tools import extract_cues, reading_hint, saved_cues
 import issues
 import server
 
-ASSETS = ("app.js", "organizations.js", "style.css")
+ASSETS = ("app.js", "organizations.js", "style.css", "analysis.js", "analysis.css", "analysis_cases.json")
 PUBLIC_FIELDS = ("party", "title", "url", "date", "speaker", "kind", "published_at")
 ROOT = Path(__file__).resolve().parent
 
@@ -71,7 +73,7 @@ def collect_source(key):
     fetch = getattr(server.ADAPTERS[key], "fetch_excerpt", None)
     if not status["success"] or status["error"] or not fetch:
         return
-    # Excerpts stay on the temporary runner and are used only to classify issues.
+    # Full excerpts stay on the runner. Only a short literal search cue can be published.
     pending = db.execute("""SELECT url FROM posts WHERE party=? AND
         COALESCE(json_extract(record,'$.excerpt'),'')='' ORDER BY day DESC,rank LIMIT 32""", (key,)).fetchall()
     deadline = time.monotonic() + 65
@@ -131,6 +133,7 @@ def current_feed(previous):
     if not records:
         raise RuntimeError("공개할 발표가 없어 배포를 중단했습니다.")
     statuses = {r["party"]: dict(r) for r in db.execute("SELECT * FROM checks")}
+    earlier = {r["url"]: r for r in previous.get("items", [])}
     now = server.now()
     return {
         "publishedAt": now, "revision": now, "updating": False, "retentionDays": server.KEEP_DAYS,
@@ -139,9 +142,27 @@ def current_feed(previous):
              **{field: statuses[key][field] for field in ("checked", "success", "error")}}
             for key in server.ORDER
         ],
-        "items": [{k: item[k] for k in PUBLIC_FIELDS if k in item} for item in records],
+        "items": [public_item(item, earlier.get(item["url"])) for item in records],
         "issues": public_groups(records, previous),
     }
+
+
+def public_item(row, previous):
+    item = {k: row[k] for k in PUBLIC_FIELDS if k in row}
+    cues = extract_cues(row.get("excerpt"))
+    hint = reading_hint(row.get("excerpt"))
+    if not row.get("excerpt") and previous and server.same_post(row, previous):
+        cues = saved_cues(previous.get("cues"))
+        saved = previous.get("reading")
+        if isinstance(saved, dict):
+            candidate = reading_hint(saved.get("anchor"))
+            if candidate == saved and len(candidate["anchor"]) <= 80:
+                hint = candidate
+    if hint:
+        item["reading"] = hint
+    if cues:
+        item["cues"] = cues
+    return item
 
 
 def saved_feed(previous):
@@ -153,7 +174,8 @@ def saved_feed(previous):
         key = item["party"]
         if key not in server.SOURCES:
             raise ValueError("알 수 없는 정당이 스냅샷에 포함되어 있습니다.")
-        items.append(server.normalize(key, {k: item[k] for k in PUBLIC_FIELDS if k in item}))
+        normalized = server.normalize(key, {k: item[k] for k in PUBLIC_FIELDS if k in item})
+        items.append(public_item(normalized, item))
     statuses = {r["id"]: r for r in previous["sources"]}
     return {
         "publishedAt": previous["publishedAt"], "revision": previous["revision"],
@@ -169,12 +191,33 @@ def saved_feed(previous):
     }
 
 
+def api_base_url(value):
+    value = value.strip()
+    if not value:
+        return ""
+    parsed = urlsplit(value)
+    if (any(char.isspace() or ord(char) < 32 for char in value)
+            or parsed.scheme != "https" or not parsed.hostname or parsed.username is not None
+            or parsed.password is not None or parsed.query or parsed.fragment
+            or not re.fullmatch(r"[A-Za-z0-9.-]+(?::[0-9]+)?", parsed.netloc)
+            or not re.fullmatch(r"(?:/[A-Za-z0-9._~-]*)*", parsed.path)
+            or any(part in (".", "..") for part in parsed.path.split("/"))):
+        raise ValueError("BRIEFING_API_URL에 공개 API의 HTTPS 기본 주소를 입력하세요.")
+    # Accessing port also rejects values outside the valid port range.
+    _ = parsed.port
+    return value.rstrip("/")
+
+
 def write_site(destination, repository, feed):
     destination.mkdir(parents=True, exist_ok=True)
     if any(destination.iterdir()):
         raise ValueError(f"배포 폴더가 비어 있어야 합니다: {destination}")
     html = BeautifulSoup((ROOT / "index.html").read_text(encoding="utf-8"), "html.parser")
-    for name, content in (("briefing-mode", "public"), ("briefing-workflow", f"https://github.com/{repository}/actions/workflows/pages.yml")):
+    metadata = {"briefing-mode": "public", "briefing-workflow": f"https://github.com/{repository}/actions/workflows/pages.yml"}
+    api = api_base_url(os.environ.get("BRIEFING_API_URL", ""))
+    if api:
+        metadata["briefing-api"] = api
+    for name, content in metadata.items():
         tag = html.new_tag("meta", attrs={"name": name, "content": content})
         html.head.append(tag)
     for tag in html.select("link[href],script[src]"):

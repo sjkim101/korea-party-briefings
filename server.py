@@ -17,6 +17,7 @@ from urllib.parse import urlsplit
 import requests
 from urllib3.util.retry import Retry
 
+from analysis_tools import extract_cues, reading_hint
 import issues
 import parties_one
 import parties_two
@@ -141,12 +142,16 @@ def store_rows(db, key, rows, start_rank, stamp):
             continue
         old = db.execute("SELECT record FROM posts WHERE url=?", (row["url"],)).fetchone()
         if old and not row.get("excerpt"):
-            excerpt = json.loads(old[0]).get("excerpt")
-            if excerpt:
-                row["excerpt"] = excerpt
+            previous = json.loads(old[0])
+            if previous.get("excerpt") and same_post(row, previous):
+                row["excerpt"] = previous["excerpt"]
         db.execute("""INSERT INTO posts(url,party,day,record,rank,seen) VALUES (?,?,?,?,?,?)
             ON CONFLICT(url) DO UPDATE SET record=excluded.record,day=excluded.day,rank=excluded.rank""",
             (row["url"], key, row["date"], json.dumps(row, ensure_ascii=False), rank, stamp))
+
+
+def same_post(row, previous):
+    return all(row.get(field) == previous.get(field) for field in ("party", "url", "date", "title"))
 
 
 def sync(key):
@@ -265,6 +270,11 @@ def snapshot(revision, day, updating=False):
     db = database()
     records = [json.loads(x[0]) for x in db.execute(
         "SELECT record FROM posts WHERE day>=? ORDER BY day DESC,rank,seen DESC,url", (day,))]
+    for record in records:
+        if cues := extract_cues(record.get("excerpt")):
+            record["cues"] = cues
+        if hint := reading_hint(record.get("excerpt")):
+            record["reading"] = hint
     checks = {r["party"]: dict(r) for r in db.execute("SELECT * FROM checks")}
     return json.dumps({
         "revision": revision, "updating": updating, "retentionDays": KEEP_DAYS,
@@ -275,6 +285,8 @@ def snapshot(revision, day, updating=False):
 
 ASSETS = {"/": ("index.html", "text/html"), "/app.js": ("app.js", "text/javascript"),
           "/style.css": ("style.css", "text/css"),
+          "/analysis.css": ("analysis.css", "text/css"), "/analysis.js": ("analysis.js", "text/javascript"),
+          "/analysis_cases.json": ("analysis_cases.json", "application/json"),
           "/organizations.js": ("organizations.js", "text/javascript")}
 
 

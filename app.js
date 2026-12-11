@@ -2,14 +2,9 @@
 const $ = selector => document.querySelector(selector);
 const panel = $('#panel');
 const isPublic = $('meta[name="briefing-mode"]')?.content === 'public';
+const publicApi = isPublic ? $('meta[name="briefing-api"]')?.content || '' : '';
 if(isPublic) {
-  const workflow=$('meta[name="briefing-workflow"]')?.content;
-  if(workflow){
-    const ownerLink=link('운영자 수집 ↗',workflow,'workflow');
-    ownerLink.title='GitHub Actions에서 저장소 운영자가 새 자료를 수집합니다.';
-    $('#refresh').after(ownerLink);
-  }
-  $('#refresh').title='마지막으로 공개된 자료를 다시 불러옵니다.';
+  $('#refresh').title=publicApi?'누구나 7개 정당의 공식 게시판을 확인할 수 있습니다.':'마지막으로 공개된 자료를 다시 불러옵니다.';
   $('label[for="query"]').textContent='제목·발언자·정당 검색';
 }
 const ui = { tab: 'compare', selected: '', query: '', filter: '', limit: 36, feed: null, lastRender: '' };
@@ -130,11 +125,13 @@ function compare() {
       check.addEventListener('change',()=>{
         if(check.checked)hiddenParties.delete(s.id);else hiddenParties.add(s.id);
         const target=document.getElementById('column-'+s.id);if(target)target.hidden=!check.checked;
+        const reading=document.getElementById('analysis-party-'+s.id);if(reading)reading.hidden=!check.checked;
         const help=document.getElementById('choose-party');if(help)help.hidden=[...represented].some(p=>!hiddenParties.has(p));
       });
       label.append(check,document.createTextNode(s.name));controls.append(label);
     }
     options.append(controls);detail.append(options);
+    if(chosen && !terms)detail.append(issueReading.attach(chosen,rows,directory,hiddenParties));
     const helper=el('p','meta','표시할 정당을 하나 이상 선택하세요.');helper.id='choose-party';helper.hidden=[...represented].some(p=>!hiddenParties.has(p));detail.append(helper);
     const cards=el('div','cards');cards.id='comparison';
     for(const s of directory) if(represented.has(s.id)){
@@ -176,7 +173,7 @@ function feedView() {
 }
 function sourceView() {
   const box=el('section');
-  const description=isPublic?'업데이트는 최근 공개된 자료를 다시 불러옵니다. 저장소 운영자가 ‘운영자 수집’을 실행하면 7개 정당 게시판을 확인합니다.':'업데이트를 누르면 7개 중앙당 게시판을 확인합니다.';
+  const description=publicApi?'누구나 업데이트를 누르면 7개 정당의 공식 게시판에서 새 글을 확인합니다. 1분 안에 다시 누르면 직전 결과를 함께 봅니다.':isPublic?'현재 저장된 공개본을 표시합니다.':'업데이트를 누르면 7개 중앙당 게시판을 확인합니다.';
   box.append(header('수집 현황',description+' 시각은 한국 시간입니다.'));
   const grid=el('div','source-list');
   for(const s of ui.feed.sources) {
@@ -231,14 +228,16 @@ function showLastCheck() {
   label.title=failed.length ? '최근 확인 실패: '+failed.map(s=>s.name).join(', ') :
     '수집 현황에서 정당별 마지막 확인 시각을 볼 수 있습니다.';
 }
-async function loadFeed() {
-  const resp=await fetch(isPublic?'./feed.json':'./api/feed',{
+async function loadFeed(url = isPublic ? './feed.json' : './api/feed') {
+  const resp=await fetch(url,{
     headers:!isPublic && tag?{'If-None-Match':tag}:{}, cache:isPublic?'no-store':'no-cache', signal:AbortSignal.timeout(14000)
   });
   if(resp.status!==304) {
     if(!resp.ok)throw new Error();
     const previous=ui.feed;
-    ui.feed=await resp.json();
+    const next=await resp.json();
+    if(!Array.isArray(next.items) || !Array.isArray(next.issues) || !next.sources?.length)throw new Error();
+    ui.feed=next;
     tag=resp.headers.get('etag') || '';
     if(isPublic && previous && previous.publishedAt!==ui.feed.publishedAt){
       orgState.rows=null;
@@ -257,6 +256,27 @@ function updateResult() {
   const message=passed.length+'곳 확인 완료';
   return failed.length ? message+' · 확인 실패: '+failed.join(', ') : message;
 }
+const waitForCheck = () => new Promise(resolve=>setTimeout(resolve,1800));
+async function gateway(path,method='GET') {
+  const response=await fetch(publicApi+path,{method,cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(12000)});
+  if(!response.ok)throw new Error();
+  return response.json();
+}
+async function publicRefresh() {
+  let status=await gateway('/refresh','POST');
+  const recent=!status.updating && status.retryAfter>0;
+  const until=Date.now()+120000;
+  while(status.updating) {
+    $('#message').textContent='7개 정당의 공식 게시판을 확인하고 있습니다.';
+    if(Date.now()>=until)throw new Error('아직 수집 결과를 받지 못했습니다. 잠시 뒤 다시 확인해 주세요.');
+    await waitForCheck();
+    status=await gateway('/status');
+  }
+  await loadFeed(publicApi+'/feed');
+  if(status.lastError)throw new Error(status.lastError);
+  const result=(recent?'1분 이내에 확인한 결과 · ':'')+updateResult();
+  notice(result,12000);
+}
 async function openFeed(requestUpdate=false) {
   const button=$('#refresh');
   button.disabled=true;
@@ -264,6 +284,17 @@ async function openFeed(requestUpdate=false) {
   $('#message').textContent='';
   try {
     if(requestUpdate)button.textContent='업데이트 중…';
+    if(publicApi) {
+      if(requestUpdate)await publicRefresh();
+      else {
+        try {await loadFeed(publicApi+'/feed');}
+        catch {
+          await loadFeed();
+          notice('수집기에 연결할 수 없어 저장된 공개본을 표시합니다.',12000);
+        }
+      }
+      return;
+    }
     if(requestUpdate && !isPublic) {
       const resp=await fetch('./api/check',{
         method:'POST', headers:{'X-Briefing-Action':'refresh'}, signal:AbortSignal.timeout(10000)
@@ -275,20 +306,17 @@ async function openFeed(requestUpdate=false) {
     if(!isPublic && ui.feed.updating) {
       button.textContent='업데이트 중…';
       $('#message').textContent='공식 게시판과 원문을 확인하고 있습니다.';
-      do {
-        await new Promise(resolve=>setTimeout(resolve,1250));
-        await loadFeed();
-      } while(ui.feed.updating);
+      do {await waitForCheck();await loadFeed();} while(ui.feed.updating);
     }
-    if(trackUpdate)notice(isPublic?'최근 공개된 자료를 불러왔습니다.':updateResult());
-  } catch {
+    if(trackUpdate)notice(isPublic?'저장된 공개본을 불러왔습니다.':updateResult());
+  } catch(error) {
+    if(!ui.feed && isPublic)try {await loadFeed();}catch {}
     offline=true;
     showLastCheck();
-    $('#message').textContent=isPublic
-      ? '공개 자료를 불러오지 못했습니다. 잠시 뒤 업데이트를 눌러 주세요.'
-      : '수집기에 연결할 수 없습니다. Mac에서 ‘정당 논평 열기.command’를 실행한 뒤 업데이트를 눌러 주세요.';
+    const hint=isPublic?'새 자료를 확인하지 못했습니다. 잠시 뒤 업데이트를 눌러 주세요.':'수집기에 연결할 수 없습니다. Mac에서 ‘정당 논평 열기.command’를 실행한 뒤 업데이트를 눌러 주세요.';
+    $('#message').textContent=(/^[가-힣]/.test(error?.message||'')?error.message:hint)+(ui.feed?' 마지막으로 불러온 자료를 표시합니다.':'');
   } finally {
-    button.textContent='업데이트';
+    button.textContent=isPublic && !publicApi?'공개본 다시 읽기':'업데이트';
     button.disabled=false;
   }
 }

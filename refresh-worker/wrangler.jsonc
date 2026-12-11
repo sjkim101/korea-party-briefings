@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "korea-party-briefings-refresh",
+  "main": "index.js",
+  "compatibility_date": "2026-06-01",
+  "workers_dev": true,
+  "durable_objects": {
+    "bindings": [{"name": "FEED", "class_name": "PartyFeed"}]
+  },
+  "migrations": [{"tag": "v1", "new_sqlite_classes": ["PartyFeed"]}]
+}

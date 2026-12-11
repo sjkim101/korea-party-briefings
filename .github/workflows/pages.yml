@@ -16,6 +16,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    env:
+      BRIEFING_API_URL: ${{ vars.BRIEFING_API_URL }}
     permissions:
       contents: read
       pages: read

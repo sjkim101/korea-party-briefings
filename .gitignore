@@ -9,3 +9,6 @@ data/
 *.sqlite3-*
 _site/
 dist/
+refresh-worker/.wrangler/
+.wrangler/
+node_modules/
